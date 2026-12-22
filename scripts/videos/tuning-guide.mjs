@@ -225,7 +225,7 @@ await segment(9, async () => {
 await segment(10, async () => {
   await step(0);
   await ring(null);
-  await d.end('Your guitar is in tune 🎸', 'Free lessons, songs and tools', 'kavinperera.github.io/thanuwa');
+  await d.end('Your guitar is in tune 🎸', 'Free lessons, songs and tools', 'kreatehub.github.io/thanuwa-site');
 });
 await d.wait(800);
 

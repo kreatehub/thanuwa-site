@@ -50,7 +50,7 @@ The current private preview is a Claude artifact visible only to its owner.
 
 ## Hosting (GitHub Pages)
 
-`.github/workflows/deploy.yml` publishes the site to `https://kavinperera.github.io/thanuwa/` after every
+`.github/workflows/deploy.yml` publishes the site to `https://kreatehub.github.io/thanuwa-site/` after every
 green CI run on `main` (or by hand: Actions → "Deploy to GitHub Pages" → Run workflow).
 
 - One-time set-up: repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.

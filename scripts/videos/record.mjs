@@ -5,7 +5,7 @@ import { chromium } from 'playwright';
 import { DEMO_USER, OVERLAY, director, startCapture } from './lib.mjs';
 
 const BASE = process.env.VIDEO_BASE || 'http://localhost:4199';
-const URL_LABEL = process.env.VIDEO_URL || 'kavinperera.github.io/thanuwa';
+const URL_LABEL = process.env.VIDEO_URL || 'kreatehub.github.io/thanuwa-site';
 const OUT = 'marketing/videos';
 const TMP = process.env.VIDEO_TMP || '/tmp/thanuwa-frames';
 mkdirSync(OUT, { recursive: true });

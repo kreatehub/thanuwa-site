@@ -1,6 +1,6 @@
 name: Deploy to GitHub Pages
 
-# Publishes https://kavinperera.github.io/thanuwa/ after every green CI run on main, or by hand
+# Publishes https://kreatehub.github.io/thanuwa-site/ after every green CI run on main, or by hand
 # (Actions → Deploy to GitHub Pages → Run workflow). One-time set-up: Settings → Pages → Source:
 # GitHub Actions.
 on:
