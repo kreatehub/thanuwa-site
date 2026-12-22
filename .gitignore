@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+playwright-report
+test-results
+*.log
+.DS_Store
+dist-preview
+dist-backend
+dist-ssr
+tests/e2e/.tuner-a-flat.wav
+screens/
+scripts/.*.mjs

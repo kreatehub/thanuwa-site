@@ -1,0 +1,178 @@
+/* Copied verbatim from the prototype (style block 10 of 11). Keep pixel parity. */
+/* ===== responsive polish ===== */
+.rowh {
+  flex-wrap: wrap;
+}
+.rowh a {
+  white-space: nowrap;
+}
+.cont {
+  flex-wrap: wrap;
+}
+@media (hover: none) {
+  .btn:hover,
+  .scard:hover,
+  .cbox:hover,
+  .pills button:hover,
+  .lvtabs button:hover,
+  #nav a:hover {
+    transform: none;
+  }
+  .btn:hover {
+    box-shadow: 3px 3px 0 var(--ol);
+  }
+  .scard:hover {
+    box-shadow: var(--sh);
+  }
+}
+@media (max-width: 600px) {
+  .wrap {
+    padding: 0 14px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  .card {
+    padding: 16px;
+  }
+  .tools {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding: 2px 8px 10px 2px;
+    margin-inline: -2px;
+  }
+  .tools > * {
+    flex: none;
+  }
+  .why {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .why .card {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 4px 14px;
+    text-align: left;
+    align-items: center;
+  }
+  .why .card svg {
+    grid-row: span 2;
+    width: 56px;
+    height: 56px;
+  }
+  .why .card b {
+    margin: 0;
+    font-size: 28px;
+  }
+  .cont .lvi {
+    display: none;
+  }
+  .les {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 12px;
+    padding: 16px;
+  }
+  .chk {
+    width: 44px;
+    height: 44px;
+  }
+  .goal {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .pa {
+    gap: 12px;
+    padding: 12px 14px;
+    top: 66px;
+  }
+  .pa .now {
+    font-size: 38px;
+    min-width: 76px;
+  }
+  .bars .c {
+    font-size: 18px;
+    padding: 10px 4px;
+  }
+  .ph {
+    padding: 12px 14px;
+  }
+  .pbody {
+    padding: 14px 14px 50px;
+  }
+  .sheet {
+    padding: 14px;
+  }
+  .stage {
+    padding: 12px;
+    border-radius: 20px;
+  }
+  .stage .top span {
+    display: none;
+  }
+  .facts {
+    margin: 18px 0 26px;
+  }
+  .hero .lead {
+    font-size: 17px;
+  }
+  .scard .art {
+    height: 112px;
+  }
+  .tgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mbox {
+    padding: 18px;
+    border-radius: 22px;
+  }
+  .whead svg {
+    width: 56px;
+    height: 75px;
+  }
+  .opts button {
+    font-size: 19px;
+  }
+}
+@media (max-width: 400px) {
+  .logo {
+    font-size: 23px;
+    gap: 6px;
+  }
+  .logo svg {
+    width: 28px;
+    height: 38px;
+  }
+  .hb {
+    width: 42px;
+    height: 42px;
+  }
+  .xpb {
+    height: 38px;
+    padding: 0 10px;
+    font-size: 14px;
+  }
+  header .wrap {
+    gap: 7px;
+  }
+  .hero h1 {
+    font-size: 40px;
+  }
+  .tun button {
+    font-size: 20px;
+    min-height: 60px;
+  }
+  #tabbar a {
+    font-size: 10px;
+    letter-spacing: -0.2px;
+  }
+}
+@media (min-width: 861px) and (max-width: 1100px) {
+  #nav a {
+    padding: 8px 10px;
+    font-size: 14.5px;
+  }
+}
+@media (min-width: 1500px) {
+  .wrap {
+    max-width: 1360px;
+  }
+}

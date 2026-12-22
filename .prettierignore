@@ -1,0 +1,11 @@
+dist
+prototype
+package-lock.json
+playwright-report
+test-results
+tests/visual/__screenshots__
+dist-preview
+supabase/seed.sql
+dist-backend
+dist-ssr
+marketing/videos

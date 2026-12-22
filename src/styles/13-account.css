@@ -1,0 +1,252 @@
+/* Accounts, profile and moderation (new in Phase 2/3; reuses the prototype's tokens). */
+.addf.one {
+  grid-template-columns: 1fr;
+  max-width: 460px;
+}
+.addf.one .btn {
+  justify-self: start;
+}
+.gbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--pp);
+  width: 100%;
+  max-width: 460px;
+  justify-content: center;
+}
+.or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 460px;
+  margin: 16px 0 8px;
+  color: var(--mu);
+  font-weight: 800;
+  font-size: 14px;
+}
+.or::before,
+.or::after {
+  content: '';
+  flex: 1;
+  border-top: 2px dashed color-mix(in srgb, var(--ol) 30%, transparent);
+}
+.linkbtn {
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  min-height: 44px;
+  font: inherit;
+  font-weight: 800;
+  color: var(--at);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.hb.me .ini {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--a);
+  color: var(--ai);
+  border: 2px solid var(--ol);
+  font-size: 15px;
+}
+.chip.st-pending {
+  background: var(--lemon);
+}
+.chip.st-rejected,
+.chip.st-taken_down {
+  background: var(--peach);
+}
+.chip.st-approved {
+  background: var(--mint);
+}
+.chip.st-local {
+  background: var(--sky);
+}
+.band img.avatar {
+  border-radius: 50%;
+  border: var(--bw) solid var(--ol);
+  box-shadow: var(--sh);
+  object-fit: cover;
+  width: 120px;
+  height: 120px;
+}
+#v-me .card + .card {
+  margin-top: 20px;
+}
+.reportf {
+  display: grid;
+  gap: 8px;
+}
+.reportf label.opt {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-weight: 800;
+  min-height: 44px;
+}
+.reportf input[type='radio'] {
+  width: 22px;
+  height: 22px;
+  min-height: 0;
+  accent-color: var(--a);
+  box-shadow: none;
+}
+.adm-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.adm-item {
+  border: var(--bw) solid var(--ol);
+  border-radius: 16px;
+  padding: 14px;
+  background: var(--pp);
+  margin-bottom: 14px;
+}
+.adm-item h3 {
+  margin: 0 0 4px;
+}
+.adm-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 12px;
+  margin: 10px 0;
+}
+.adm-cols pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 360px;
+  overflow: auto;
+  background: var(--p2);
+  border-radius: 12px;
+  padding: 10px;
+  margin: 0;
+  font-size: 13px;
+}
+.adm-flags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* "New version ready" banner (service worker update) */
+#toast .update {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Text areas use the page font, not the browser's monospace default */
+textarea {
+  font-family: inherit;
+}
+
+/* Account control, top right of every page */
+.acct-slot {
+  width: 46px;
+  height: 46px;
+}
+.acct-in {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 46px;
+  padding: 0 14px;
+  white-space: nowrap;
+}
+.acct-in svg {
+  width: 20px;
+  height: 20px;
+}
+.acct {
+  position: relative;
+}
+.acct-me {
+  width: auto;
+  min-width: 46px;
+  padding: 0 6px;
+  display: inline-flex;
+  gap: 8px;
+}
+.acct-me .acct-label {
+  font-weight: 800;
+  padding-right: 6px;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.acct-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  z-index: 80;
+  min-width: 220px;
+  background: var(--pp);
+  border: var(--bw) solid var(--ol);
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 var(--ol);
+  padding: 8px;
+  display: grid;
+  gap: 4px;
+}
+.acct-who {
+  margin: 4px 8px 8px;
+  display: grid;
+  font-size: 14px;
+}
+.acct-who span {
+  color: var(--mu);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.acct-menu [role='menuitem'] {
+  text-align: left;
+  font:
+    800 16px Nunito,
+    'Noto Sans Sinhala',
+    'Noto Sans Tamil',
+    sans-serif;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 0;
+  background: none;
+  color: inherit;
+  min-height: 44px;
+}
+.acct-menu [role='menuitem']:hover,
+.acct-menu [role='menuitem']:focus-visible {
+  background: var(--lemon);
+}
+/* Phones: the sign-in button and greeting shrink to icons so the header still fits */
+@media (max-width: 520px) {
+  .acct-label {
+    display: none;
+  }
+  .acct-in {
+    width: 46px;
+    padding: 0;
+    justify-content: center;
+  }
+  .acct-me {
+    padding: 0;
+    justify-content: center;
+  }
+}
+@media (max-width: 420px) {
+  /* Room for the account button: the page tour is still in Settings → Replay tour */
+  #tourBtn {
+    display: none;
+  }
+  .acct-in svg,
+  .acct-me .ini {
+    width: 24px;
+    height: 24px;
+  }
+}

@@ -1,0 +1,88 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Lint, type-check, unit tests, build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+
+  e2e:
+    name: End-to-end and visual tests (360 px and 1280 px)
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - run: npx playwright install --with-deps chromium
+      # Screenshots depend on the machine's font rendering, so re-record the
+      # prototype baselines on this runner, then compare the app against them.
+      - name: Record prototype screenshots on this runner
+        run: npm run visual:baseline
+      - name: Compare the app with the prototype and run end-to-end flows
+        run: npx playwright test --trace off --project 'app-*'
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: |
+            playwright-report
+            test-results
+
+  backend:
+    name: Database rules and account flows (local Supabase)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Start local Supabase
+        # Retried once: the runner sometimes still holds a port from an earlier container.
+        run: npm run db:start || (npx supabase stop --no-backup && npm run db:start)
+      - name: Access-rule tests (pgTAP)
+        run: npm run db:test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build && npm run build:backend-test
+      - name: Sign-in, sync, sharing and moderation flows
+        run: npm run e2e:backend
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-report
+          path: |
+            playwright-report
+            test-results

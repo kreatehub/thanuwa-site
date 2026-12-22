@@ -1,0 +1,52 @@
+/* Copied verbatim from the prototype (style block 9 of 11). Keep pixel parity. */
+.cgrid2 {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 20px;
+  padding: 4px 6px 34px 2px;
+}
+@media (max-width: 900px) {
+  .cgrid2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.cls {
+  display: grid;
+  gap: 12px;
+}
+.cl {
+  padding: 16px;
+  border-radius: 18px;
+  border: var(--bw) solid var(--ol);
+  background: var(--p2);
+}
+.cl b {
+  font-size: 18px;
+  font-weight: 900;
+}
+.cl .meta {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+.req {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 2px dashed color-mix(in srgb, var(--ol) 25%, transparent);
+}
+.clform {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+.clform label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 900;
+  gap: 5px;
+}

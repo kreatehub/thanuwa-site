@@ -1,0 +1,146 @@
+/* Copied verbatim from the prototype (style block 5 of 11). Keep pixel parity. */
+.lvtabs {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 6px 8px 16px 4px;
+}
+.lvtabs button {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 8px;
+  border-radius: 18px;
+  border: var(--bw) solid var(--ol);
+  background: var(--pp);
+  text-align: left;
+  box-shadow: 3px 3px 0 var(--ol);
+  font-weight: 900;
+  transition: transform 0.15s;
+}
+.lvtabs button svg {
+  width: 44px;
+  height: 44px;
+}
+.lvtabs button small {
+  display: block;
+  font-size: 12.5px;
+  color: var(--mu);
+  font-weight: 800;
+}
+.lvtabs button.on {
+  background: var(--a);
+  color: var(--ai);
+  transform: translateY(-3px) rotate(-1.5deg);
+}
+.lvtabs button.on small {
+  color: var(--ai);
+}
+.lvhead {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 10px 0 18px;
+}
+.lessons {
+  display: grid;
+  gap: 16px;
+}
+.les {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  gap: 14px;
+  padding: 20px;
+  border-radius: var(--r);
+  background: var(--pp);
+  border: var(--bw) solid var(--ol);
+  box-shadow: var(--sh);
+  transition: transform 0.2s;
+}
+.les.dn {
+  background: color-mix(in srgb, var(--a) 14%, var(--pp));
+}
+.chk {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  border: var(--bw) solid var(--ol);
+  background: var(--pp);
+  display: grid;
+  place-items: center;
+  box-shadow: 3px 3px 0 var(--ol);
+  transition: transform 0.2s;
+}
+.chk svg {
+  width: 26px;
+  opacity: 0;
+  transform: scale(0.3) rotate(-30deg);
+  transition: all 0.35s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+.les.dn .chk {
+  background: var(--a);
+  color: var(--ai);
+}
+.les.dn .chk svg {
+  opacity: 1;
+  transform: none;
+}
+.chk:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ol);
+}
+.les h3 {
+  margin: 4px 0 6px;
+}
+.goal {
+  display: flex;
+  gap: 10px;
+  background: var(--lemon);
+  border: 2px solid var(--ol);
+  padding: 10px 14px;
+  border-radius: 14px;
+  margin-top: 12px;
+  font-size: 15.5px;
+}
+.goal b {
+  flex: none;
+}
+.mini {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.mini span {
+  width: 82px;
+  cursor: pointer;
+  color: var(--ink);
+  background: var(--pp);
+  border: 2px solid var(--ol);
+  border-radius: 14px;
+  padding: 4px;
+  box-shadow: 2px 2px 0 var(--ol);
+}
+.acc details {
+  border-bottom: 2px dashed color-mix(in srgb, var(--ol) 25%, transparent);
+  padding: 14px 0;
+}
+.acc summary {
+  font-weight: 900;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 17px;
+}
+.acc summary::after {
+  content: '+';
+  font-family: 'Lilita One';
+  font-size: 26px;
+  line-height: 0.8;
+}
+.acc details[open] summary::after {
+  content: '–';
+}

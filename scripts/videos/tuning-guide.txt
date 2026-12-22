@@ -1,0 +1,11 @@
+0|Hi! In this short video, you will learn how to tune your guitar, step by step. You don't need any experience. Just your guitar, and this website.
+1|First, meet the six strings. Hold the guitar on your lap. The thickest string, closest to your face, is string number six. It is called E. Then come A, D, G, and B. The thinnest string, number one, is also called E.
+2|Each string is wound around a tuning peg, on the head of the guitar. Follow a string with your finger to find its peg. Turning the peg one way tightens the string, and the sound goes higher. Turning it the other way loosens the string, and the sound goes lower.
+3|Now open the tuner. Go to the Practice page, and find the Tuner box. Tap, Use mic. When your browser asks, choose Allow, so the tuner can hear your guitar. Nothing is recorded.
+4|Pluck the thickest string, the low E, and let it ring. Don't press any frets. The tuner shows the note it hears, and a needle.
+5|The needle is on the left, and it says, too low. So the string is too loose. Turn its peg slowly, to tighten it. Just a little at a time. Then pluck again, and watch the needle move.
+6|When the needle reaches the middle, and turns green, that string is in tune. Well done!
+7|Now the A string. Here, the needle is on the right, and it says, too high. The string is too tight. Loosen the peg a little, until the needle comes back to the middle.
+8|Do the same for the other strings: D, G, B, and the thin E. One string at a time. Pluck, look, turn a little, and pluck again. Always turn gently. A string tuned far too high can break.
+9|Tip: tuning one string can pull the others a little, so check all six strings one more time. No microphone? Tap a string button to hear its note, and turn the peg until your string sounds the same.
+10|That's it! Your guitar is in tune, and ready to play. Tune up every time you practise. Happy playing, from Thanuwa!

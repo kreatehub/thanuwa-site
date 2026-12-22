@@ -1,0 +1,173 @@
+/* Copied verbatim from the prototype (style block 2 of 11). Keep pixel parity. */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-bottom: var(--bw) solid var(--ol);
+}
+header .wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 70px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: 'Lilita One';
+  font-size: 27px;
+}
+.logo svg {
+  width: 34px;
+  height: 46px;
+  transform: rotate(-12deg);
+}
+.logo small {
+  font-family: Nunito;
+  font-weight: 900;
+  font-size: 12px;
+  background: var(--a);
+  color: var(--ai);
+  border: 2px solid var(--ol);
+  border-radius: 8px;
+  padding: 0 5px;
+  transform: rotate(6deg);
+}
+#nav {
+  display: flex;
+  gap: 4px;
+  margin: 0 auto;
+}
+#nav a {
+  padding: 8px 14px;
+  border-radius: 12px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 15.5px;
+  border: var(--bw) solid transparent;
+  transition: transform 0.15s;
+}
+#nav a:hover {
+  transform: rotate(-2deg);
+}
+#nav a.on {
+  background: var(--a);
+  color: var(--ai);
+  border-color: var(--ol);
+  box-shadow: 3px 3px 0 var(--ol);
+}
+.hb {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  border: var(--bw) solid var(--ol);
+  background: var(--pp);
+  display: grid;
+  place-items: center;
+  box-shadow: 3px 3px 0 var(--ol);
+  font-weight: 900;
+}
+.hb:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ol);
+}
+.hb svg {
+  width: 22px;
+  height: 22px;
+}
+.xpb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 900;
+  font-size: 15px;
+  padding: 0 12px;
+  height: 42px;
+  border-radius: 999px;
+  border: var(--bw) solid var(--ol);
+  background: var(--a);
+  color: var(--ai);
+}
+#tabbar {
+  display: none;
+}
+@media (max-width: 860px) {
+  #nav {
+    display: none;
+  }
+  .logo {
+    margin-right: auto;
+  }
+  #tabbar {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 30;
+    background: var(--pp);
+    border-top: var(--bw) solid var(--ol);
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+  }
+  #tabbar a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    font-size: 11px;
+    font-weight: 900;
+    color: var(--mu);
+    text-decoration: none;
+    padding: 4px 0;
+    border-radius: 12px;
+  }
+  #tabbar a.on {
+    color: var(--ink);
+    background: var(--a);
+  }
+  #tabbar svg {
+    width: 23px;
+    height: 23px;
+  }
+  body {
+    padding-bottom: 80px;
+  }
+}
+.band {
+  background: var(--c);
+  position: relative;
+  padding: 34px 0 18px;
+}
+.band .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.band .art {
+  width: 110px;
+  height: 110px;
+  flex: none;
+}
+.band p {
+  max-width: 60ch;
+  margin: 0;
+}
+.wv {
+  display: block;
+  width: 100%;
+  height: 26px;
+  margin-bottom: 22px;
+}
+@media (max-width: 600px) {
+  .band .art {
+    width: 76px;
+    height: 76px;
+  }
+}

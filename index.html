@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" data-accent="mango">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ffc93c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script>
+      // Paint the saved accent colour before the app loads, so the page does not flash mango first.
+      try {
+        var a = JSON.parse(localStorage.getItem('tz-accent'));
+        if (a) document.documentElement.dataset.accent = a;
+      } catch (e) {}
+    </script>
+    <title>Thanuwa guitar school</title>
+    <meta
+      name="description"
+      content="Free guitar lessons from Sri Lanka: a six-level path, Sinhala and English songs with play-along, transpose and capo tools, a tuner, metronome and practice games."
+    />
+  </head>
+  <body>
+    <!-- illustration sprite (original drawings, unchanged from the prototype) -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="mascot" viewBox="0 0 210 280">
+          <g stroke="#1b1b1f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M47 178Q20 160 26 128" fill="none" />
+            <circle cx="26" cy="122" r="9" fill="#ffd9b3" />
+            <path d="M163 178Q190 176 190 202" fill="none" />
+            <circle cx="190" cy="208" r="9" fill="#ffd9b3" />
+            <ellipse cx="80" cy="268" rx="16" ry="8" fill="#1b1b1f" />
+            <ellipse cx="130" cy="268" rx="16" ry="8" fill="#1b1b1f" />
+            <rect x="89" y="6" width="32" height="44" rx="9" fill="#8b5a2b" />
+            <circle cx="80" cy="18" r="6" fill="#ffc93c" />
+            <circle cx="80" cy="36" r="6" fill="#ffc93c" />
+            <circle cx="130" cy="18" r="6" fill="#ffc93c" />
+            <circle cx="130" cy="36" r="6" fill="#ffc93c" />
+            <rect x="95" y="46" width="20" height="74" fill="#d49a5a" />
+            <path
+              d="M105 96C147 96 159 124 145 150C175 162 173 258 105 260C37 258 35 162 65 150C51 124 63 96 105 96Z"
+              fill="#ff8a3d"
+            />
+            <circle cx="105" cy="192" r="17" fill="#3a1d10" />
+            <rect x="81" y="226" width="48" height="12" rx="5" fill="#6b3b17" />
+          </g>
+          <path d="M94 200Q105 208 116 200Q105 193 94 200Z" fill="#ff6b8b" />
+          <g stroke="#1b1b1f" stroke-width="3">
+            <line x1="95" x2="115" y1="64" y2="64" />
+            <line x1="95" x2="115" y1="82" y2="82" />
+            <line x1="95" x2="115" y1="100" y2="100" />
+          </g>
+          <g stroke="#fff3c4" stroke-width="1.6">
+            <line x1="100" x2="100" y1="48" y2="228" />
+            <line x1="105" x2="105" y1="48" y2="228" />
+            <line x1="110" x2="110" y1="48" y2="228" />
+          </g>
+          <ellipse cx="80" cy="152" rx="7.5" ry="9.5" fill="#1b1b1f" />
+          <circle cx="82.5" cy="148" r="2.8" fill="#fff" />
+          <ellipse cx="130" cy="152" rx="7.5" ry="9.5" fill="#1b1b1f" />
+          <circle cx="132.5" cy="148" r="2.8" fill="#fff" />
+          <ellipse cx="66" cy="172" rx="9" ry="5" fill="#ff5d8f" opacity=".55" />
+          <ellipse cx="144" cy="172" rx="9" ry="5" fill="#ff5d8f" opacity=".55" />
+        </symbol>
+        <symbol id="sun" viewBox="0 0 120 120">
+          <g stroke="#1b1b1f" stroke-width="4" stroke-linecap="round">
+            <g class="spin">
+              <line x1="60" y1="4" x2="60" y2="18" />
+              <line x1="60" y1="102" x2="60" y2="116" />
+              <line x1="4" y1="60" x2="18" y2="60" />
+              <line x1="102" y1="60" x2="116" y2="60" />
+              <line x1="20" y1="20" x2="30" y2="30" />
+              <line x1="90" y1="90" x2="100" y2="100" />
+              <line x1="100" y1="20" x2="90" y2="30" />
+              <line x1="20" y1="100" x2="30" y2="90" />
+            </g>
+            <circle cx="60" cy="60" r="30" fill="#ffc93c" />
+          </g>
+          <circle cx="50" cy="56" r="3.5" fill="#1b1b1f" />
+          <circle cx="70" cy="56" r="3.5" fill="#1b1b1f" />
+          <path d="M50 68Q60 76 70 68" fill="none" stroke="#1b1b1f" stroke-width="3.5" stroke-linecap="round" />
+        </symbol>
+        <symbol id="palm" viewBox="0 0 124 184">
+          <g stroke="#1b1b1f" stroke-width="4" stroke-linejoin="round">
+            <path d="M56 182C52 134 50 94 62 56L72 58C64 96 68 134 72 182Z" fill="#b8733f" />
+            <path d="M66 56C42 32 16 36 6 54C28 46 46 48 66 56Z" fill="#2fbf71" />
+            <path d="M66 56C90 30 114 34 120 52C100 44 84 48 66 56Z" fill="#2fbf71" />
+            <path d="M66 56C52 22 66 6 82 4C72 22 70 38 66 56Z" fill="#45d483" />
+            <path d="M66 56C32 62 20 82 22 100C36 80 50 68 66 56Z" fill="#45d483" />
+            <path d="M66 56C100 60 112 80 110 98C96 80 82 68 66 56Z" fill="#2fbf71" />
+            <circle cx="60" cy="64" r="6" fill="#6b3b17" />
+            <circle cx="72" cy="66" r="6" fill="#6b3b17" />
+          </g>
+        </symbol>
+        <symbol id="cloud" viewBox="0 0 130 64">
+          <path
+            d="M22 58C6 58 4 38 18 34C16 18 36 10 48 20C54 4 82 2 88 22C102 14 120 24 114 40C126 44 124 58 110 58Z"
+            fill="#fff"
+            stroke="#1b1b1f"
+            stroke-width="4"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="note" viewBox="0 0 44 64">
+          <g stroke="#1b1b1f" stroke-width="4" stroke-linejoin="round">
+            <path d="M22 10V48" fill="none" />
+            <path d="M22 8C30 10 38 16 38 26C34 20 28 18 22 20Z" fill="currentColor" />
+            <ellipse cx="14" cy="50" rx="11" ry="8" transform="rotate(-20 14 50)" fill="currentColor" />
+          </g>
+        </symbol>
+        <symbol id="vinyl" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="47" fill="#1b1b1f" />
+          <circle cx="50" cy="50" r="39" fill="none" stroke="#3b3b44" stroke-width="2" />
+          <circle cx="50" cy="50" r="32" fill="none" stroke="#3b3b44" stroke-width="2" />
+          <circle cx="50" cy="50" r="21" fill="currentColor" stroke="#1b1b1f" stroke-width="3" />
+          <circle cx="50" cy="50" r="3" fill="#fff8ec" />
+          <path d="M24 30Q34 18 48 16" stroke="#ffffff55" stroke-width="3" fill="none" stroke-linecap="round" />
+        </symbol>
+        <symbol id="lv0" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <path d="M32 40V24" fill="none" />
+            <path d="M32 28C22 28 15 22 15 13C25 13 32 19 32 28Z" fill="#2fbf71" />
+            <path d="M32 24C41 24 49 18 49 9C39 9 32 15 32 24Z" fill="#45d483" />
+            <path d="M16 38H48L44 60H20Z" fill="#ff8a3d" />
+          </g>
+        </symbol>
+        <symbol id="lv1" viewBox="0 0 64 64">
+          <path
+            d="M32 60C19 47 8 31 8 18C8 9 17 4 32 4C47 4 56 9 56 18C56 31 45 47 32 60Z"
+            fill="#ffc93c"
+            stroke="#1b1b1f"
+            stroke-width="3.5"
+          />
+          <path
+            d="M24 16L28 26L38 27L30 33L33 43L24 37L16 43L18 33L10 27L20 26Z"
+            transform="translate(8 2) scale(.8)"
+            fill="#fff"
+            stroke="#1b1b1f"
+            stroke-width="3"
+          />
+        </symbol>
+        <symbol id="lv2" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M10 24V46C10 52 20 56 32 56S54 52 54 46V24" fill="#ff6b57" />
+            <path d="M14 30L22 50M30 32L34 54M50 30L42 52" fill="none" stroke-width="2.5" />
+            <ellipse cx="32" cy="24" rx="22" ry="8" fill="#fff" />
+            <path d="M20 4L34 20M50 4L36 20" fill="none" />
+          </g>
+        </symbol>
+        <symbol id="lv3" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <path d="M4 58L25 22L35 36L43 26L60 58Z" fill="#19c3a6" />
+            <path d="M19 32L25 22L31 31L26 29Z" fill="#fff" />
+            <path d="M25 22V6" fill="none" />
+            <path d="M25 6H40L36 11L40 16H25Z" fill="#ff6b57" />
+          </g>
+        </symbol>
+        <symbol id="lv4" viewBox="0 0 64 64">
+          <path
+            d="M38 3L13 36H30L24 61L52 25H35Z"
+            fill="#ffc93c"
+            stroke="#1b1b1f"
+            stroke-width="3.5"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="lv5" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <path d="M8 48L11 16L23 30L32 10L41 30L53 16L56 48Z" fill="#ffc93c" />
+            <rect x="8" y="46" width="48" height="10" rx="3" fill="#ff8a3d" />
+            <circle cx="32" cy="34" r="4" fill="#ff7eb6" />
+          </g>
+        </symbol>
+        <symbol id="ic-tuner" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <path d="M16 6H26V30A6 6 0 0 0 38 30V6H48V30A16 16 0 0 1 16 30Z" fill="#4da8ff" />
+            <rect x="27" y="44" width="10" height="16" rx="3" fill="#ffc93c" />
+          </g>
+        </symbol>
+        <symbol id="ic-metro" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M14 58L24 6H40L50 58Z" fill="#ff8a3d" />
+            <rect x="18" y="44" width="28" height="8" fill="#fff" />
+            <path d="M32 46L46 14" fill="none" />
+            <circle cx="43" cy="21" r="5" fill="#ffc93c" />
+          </g>
+        </symbol>
+        <symbol id="ic-strum" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <path d="M20 4L34 20H26V40H14V20H6Z" fill="#19c3a6" />
+            <path d="M44 60L30 44H38V24H50V44H58Z" fill="#ff6b57" />
+          </g>
+        </symbol>
+        <symbol id="ic-clock" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="26" y="3" width="12" height="8" rx="2" fill="#ff6b57" />
+            <circle cx="32" cy="36" r="23" fill="#fff" />
+            <path d="M32 36V22M32 36L42 42" fill="none" />
+          </g>
+        </symbol>
+        <symbol id="ic-ear" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <path d="M10 38A22 22 0 0 1 54 38" fill="none" stroke-width="5" />
+            <rect x="6" y="34" width="14" height="22" rx="6" fill="#ff7eb6" />
+            <rect x="44" y="34" width="14" height="22" rx="6" fill="#ff7eb6" />
+          </g>
+        </symbol>
+        <symbol id="ic-fret" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5">
+            <rect x="4" y="12" width="56" height="40" rx="6" fill="#d49a5a" />
+            <path d="M20 12V52M36 12V52M50 12V52" stroke-width="2.5" />
+            <path d="M4 22H60M4 32H60M4 42H60" stroke="#fff3c4" stroke-width="2" />
+            <circle cx="28" cy="32" r="6" fill="#ffc93c" />
+          </g>
+        </symbol>
+        <symbol id="ic-capo" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round">
+            <rect x="4" y="24" width="56" height="16" rx="8" fill="#8b7cff" />
+            <rect x="24" y="8" width="16" height="48" rx="6" fill="#ffc93c" />
+          </g>
+        </symbol>
+        <symbol id="ic-cal" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+            <rect x="6" y="10" width="52" height="48" rx="8" fill="#fff" />
+            <path d="M6 18A8 8 0 0 1 14 10H50A8 8 0 0 1 58 18V24H6Z" fill="#ff6b57" />
+            <path d="M20 40L28 48L44 32" fill="none" stroke="#19c3a6" stroke-width="5" />
+          </g>
+        </symbol>
+        <symbol id="ic-mega" viewBox="0 0 64 64">
+          <g stroke="#1b1b1f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M8 26H20L44 12V52L20 38H8Z" fill="#ffc93c" />
+            <path d="M14 38L18 54H26L24 38" fill="#ff8a3d" />
+            <path d="M52 24Q58 32 52 40M56 16Q66 32 56 48" fill="none" />
+          </g>
+        </symbol>
+        <symbol id="ic-house" viewBox="0 0 24 24">
+          <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+        </symbol>
+      </defs>
+    </svg>
+    <div id="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

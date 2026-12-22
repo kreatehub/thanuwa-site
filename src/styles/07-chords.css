@@ -1,0 +1,78 @@
+/* Copied verbatim from the prototype (style block 7 of 11). Keep pixel parity. */
+.ctabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 6px 16px 2px;
+}
+.ctabs button {
+  flex: none;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: var(--bw) solid var(--ol);
+  background: var(--pp);
+  font-weight: 900;
+  box-shadow: 2px 2px 0 var(--ol);
+}
+.ctabs button.on {
+  background: var(--ink);
+  color: var(--bg);
+}
+.cgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 14px;
+  padding: 2px 6px 4px 2px;
+}
+.cbox {
+  background: var(--pp);
+  border: var(--bw) solid var(--ol);
+  border-radius: 18px;
+  padding: 10px 8px 8px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 var(--ol);
+  transition: transform 0.15s;
+}
+.cbox:hover {
+  transform: rotate(-3deg) translateY(-3px);
+}
+.cbox svg {
+  width: 100%;
+  max-width: 120px;
+  color: var(--ink);
+}
+.cbox .t {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--mu);
+}
+.namer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 18px;
+  align-items: center;
+}
+@media (max-width: 760px) {
+  .namer {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+#nmSvg {
+  width: 100%;
+  cursor: pointer;
+  user-select: none;
+}
+.nmres {
+  text-align: center;
+}
+.nmres b {
+  display: block;
+  font-family: 'Lilita One';
+  font-weight: 400;
+  font-size: 58px;
+  line-height: 1.05;
+  color: var(--ink);
+  text-shadow: 4px 4px 0 var(--a);
+}

@@ -1,0 +1,177 @@
+/* Beginner helpers, drawn in the site's existing style. */
+
+/* Home: "New to guitar? Start here" */
+.start-here {
+  margin: 26px 0 8px;
+  background: var(--lemon);
+}
+.start-here h2 {
+  margin-bottom: 4px;
+}
+.start-here > p {
+  margin: 0 0 16px;
+}
+.start-here .steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.start-here .steps a {
+  display: flex;
+  gap: 12px;
+  height: 100%;
+  padding: 16px;
+  border: var(--bw) solid var(--ol);
+  border-radius: 18px;
+  background: var(--pp);
+  box-shadow: var(--sh);
+  color: var(--ink);
+  text-decoration: none;
+  transition:
+    transform 0.12s,
+    box-shadow 0.12s;
+}
+.start-here .steps a:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ol);
+}
+.start-here .steps a > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.start-here .num {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: var(--bw) solid var(--ol);
+  background: var(--a);
+  color: var(--ai);
+  font:
+    400 22px 'Lilita One',
+    sans-serif;
+}
+.start-here b {
+  font-size: 18px;
+  line-height: 1.25;
+}
+.start-here .go {
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--at);
+  font-weight: 900;
+}
+@media (max-width: 800px) {
+  .start-here .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Learn: chord library link and the word list */
+.learn-help {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 18px;
+}
+.learn-chords {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.learn-chords b,
+.glossary summary b {
+  font-size: 18px;
+}
+.glossary summary,
+.more-tools summary {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  list-style-position: inside;
+}
+.glossary summary b::after,
+.more-tools summary b::after {
+  content: ' ▾';
+}
+.glossary[open] summary b::after,
+.more-tools[open] summary b::after {
+  content: ' ▴';
+}
+.glossary summary::-webkit-details-marker,
+.more-tools summary::-webkit-details-marker {
+  display: none;
+}
+.glossary summary,
+.more-tools summary {
+  list-style: none;
+}
+.glossary dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+  margin: 14px 0 0;
+}
+.glossary dt {
+  font-weight: 900;
+}
+.glossary dd {
+  margin: 0;
+  font-size: 15px;
+  color: var(--mu);
+}
+@media (max-width: 800px) {
+  .learn-help,
+  .glossary dl {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Practice: advanced tools behind "More tools" */
+.more-tools {
+  margin: 0 6px 34px 2px;
+  padding: 16px 20px;
+  border: var(--bw) solid var(--ol);
+  border-radius: var(--r);
+  background: var(--pp);
+  box-shadow: var(--sh);
+}
+.more-tools summary b {
+  font-family: 'Lilita One', 'Noto Sans Sinhala', 'Noto Sans Tamil', Nunito, sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+.more-tools[open] .tgrid {
+  margin-top: 18px;
+  padding-bottom: 4px;
+}
+
+/* Home hero in 3D: the canvas fills the scene; the flat drawing hides once it is ready. */
+.scene3d-host {
+  position: absolute;
+  inset: -20px 0 0;
+}
+.scene3d-host canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: fade-in 0.6s ease both;
+}
+.scene.is3d > svg {
+  visibility: hidden;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}

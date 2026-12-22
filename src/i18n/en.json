@@ -1,0 +1,1573 @@
+{
+  "meta": {
+    "title": "Thanuwa guitar school",
+    "description": "Free guitar lessons from Sri Lanka: a six-level path, Sinhala and English songs with play-along, transpose and capo tools, a tuner, metronome and practice games.",
+    "pages": {
+      "home": {
+        "title": "Thanuwa guitar school",
+        "description": "Free guitar lessons from Sri Lanka: a six-level path, Sinhala and English songs with play-along, transpose and capo tools, a tuner, metronome and practice games."
+      },
+      "learn": {
+        "title": "Learn guitar step by step · Thanuwa",
+        "description": "A free six-level path from holding the guitar to barre chords and Baila, with daily tasks, points and badges."
+      },
+      "songs": {
+        "title": "Sinhala and English songs with chords · Thanuwa",
+        "description": "Guitar chords for Sinhala and English songs, with transpose, capo tips, easy shapes and play-along."
+      },
+      "chords": {
+        "title": "Guitar chord chart and chord namer · Thanuwa",
+        "description": "Diagrams for every common guitar chord, easy versions, and a chord namer that tells you what you are playing."
+      },
+      "practice": {
+        "title": "Guitar practice tools: tuner, metronome, strumming · Thanuwa",
+        "description": "Free tuner, metronome, strum trainer with Baila 6/8, one-minute chord changes, ear trainer and fretboard quiz."
+      },
+      "community": {
+        "title": "Guitar classes and song requests in Sri Lanka · Thanuwa",
+        "description": "Find guitar classes near you in Sri Lanka, request songs and add chords for the songs people want."
+      },
+      "me": {
+        "title": "Your profile · Thanuwa",
+        "description": "Free guitar lessons from Sri Lanka: a six-level path, Sinhala and English songs with play-along, transpose and capo tools, a tuner, metronome and practice games."
+      },
+      "admin": {
+        "title": "Moderation · Thanuwa",
+        "description": "Free guitar lessons from Sri Lanka: a six-level path, Sinhala and English songs with play-along, transpose and capo tools, a tuner, metronome and practice games."
+      },
+      "privacy": {
+        "title": "Privacy · Thanuwa",
+        "description": "What Thanuwa keeps about you, where it is kept, and how to delete it."
+      },
+      "about": {
+        "title": "About Thanuwa · free guitar school from Sri Lanka",
+        "description": "Why Thanuwa exists, what it offers, and why it is free."
+      },
+      "faq": {
+        "title": "Questions and answers · Thanuwa",
+        "description": "How to sign up, log in, practise, add songs, use offline, and more."
+      },
+      "terms": {
+        "title": "Terms of use · Thanuwa",
+        "description": "The simple rules for using and sharing on Thanuwa."
+      },
+      "contact": {
+        "title": "Contact · Thanuwa",
+        "description": "Send a question, idea, song request or takedown notice to the Thanuwa team."
+      },
+      "notFound": {
+        "title": "Page not found · Thanuwa",
+        "description": "This page could not be found."
+      },
+      "tuning": {
+        "title": "How to tune your guitar, step by step · Thanuwa",
+        "description": "A short video and simple steps for complete beginners: name the strings, find the pegs and tune with your phone’s microphone."
+      }
+    },
+    "song": {
+      "title": "{title} chords – {artist} · Thanuwa",
+      "titleNoArtist": "{title} chords · Thanuwa",
+      "description": "{title}{by}: guitar chords in {key}{capo}, with transpose, easy shapes and play-along. Free on Thanuwa.",
+      "by": " by {artist}",
+      "capo": ", capo {n}"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "learn": "Learn",
+    "songs": "Songs",
+    "chords": "Chords",
+    "practice": "Practice",
+    "community": "Community"
+  },
+  "header": {
+    "xp": "Your points",
+    "tour": "Show the walkthrough for this page",
+    "settings": "Settings and colour themes",
+    "signIn": "Sign in",
+    "hi": "Hi, {name}",
+    "account": "Your account: {name}",
+    "profile": "My profile",
+    "signOut": "Sign out",
+    "signedOut": "You’re signed out",
+    "homeLabel": "Thanuwa home",
+    "mainNav": "Main menu"
+  },
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "add": "Add",
+    "start": "Start",
+    "stop": "Stop",
+    "play": "Play",
+    "bpm": "BPM",
+    "capo": "Capo {n}",
+    "back": "Back",
+    "arrow": "{label} →",
+    "open": "Open"
+  },
+  "lang": {
+    "si": "Sinhala",
+    "en": "English",
+    "ta": "Tamil",
+    "instrumental": "Instrumental"
+  },
+  "difficulty": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced"
+  },
+  "kind": {
+    "lyrics": "Lyrics + chords",
+    "chords": "Chords only",
+    "community": "Community"
+  },
+  "xp": {
+    "toast": "+{n} points · {why}",
+    "why": {
+      "lesson": "lesson done",
+      "song": "played a song",
+      "share": "song shared",
+      "changes": "changes drill",
+      "ear": "ear",
+      "fretboard": "fretboard",
+      "log": "practice logged",
+      "plan": "plan step"
+    },
+    "badge": "New badge: {name}"
+  },
+  "home": {
+    "sticker": "Ayubowan! 🇱🇰 Made in Sri Lanka",
+    "titleA": "Learn guitar the fun way, ",
+    "titleHl": "from zero",
+    "titleB": " to hero.",
+    "lead": "Bite-size lessons, the Sinhala and English songs you love, and games that make practice feel like play. Twenty minutes a day. Totally free.",
+    "ctaStart": "Start learning ▶",
+    "ctaSongs": "Explore songs",
+    "factLevels": "levels",
+    "factLessons": "lessons",
+    "factTools": "tools & games",
+    "stageTap": "Tap a chord to see it and hear it",
+    "strum": "Strum",
+    "arpeggio": "Arpeggio",
+    "neckLabel": "Guitar neck showing the selected chord",
+    "hint": {
+      "major": "major",
+      "minor": "minor",
+      "barre": "major · barre"
+    },
+    "continue": "Continue · Level {n} of 5",
+    "next": "Next: {lesson}",
+    "continueBtn": "Continue →",
+    "statStreak": "day streak",
+    "statXp": "points",
+    "statLessons": "lessons",
+    "planTitle": "Today's {n}-minute plan",
+    "planMin": "{n} min",
+    "plan": {
+      "0": {
+        "title": "Warm up and tune",
+        "text": "Tune, then a 1-2-3-4 finger walk on each string"
+      },
+      "1": {
+        "title": "Chord changes",
+        "text": "One-minute changes on your slowest pair"
+      },
+      "2": {
+        "title": "Rhythm",
+        "text": "Strum trainer at a tempo you can hold"
+      },
+      "3": {
+        "title": "Lesson",
+        "text": "{lesson}: {task}"
+      }
+    },
+    "planDone": "Plan complete! Practice logged",
+    "popular": "Popular to play",
+    "allSongs": "All songs →",
+    "whyTitle": "9 in 10 beginners quit. Here's how we beat that.",
+    "why": {
+      "0": {
+        "big": "1 goal",
+        "text": "per lesson, so you always know when you've nailed it."
+      },
+      "1": {
+        "big": "Points & badges",
+        "text": "make slow progress visible. A third of quitters say they feel stuck."
+      },
+      "2": {
+        "big": "20 min",
+        "text": "a day plan built around the time you really have."
+      },
+      "3": {
+        "big": "Free",
+        "text": "play-along and fingerstyle tools other sites put behind a paywall."
+      }
+    },
+    "wantedTitle": "Trending in Sri Lanka · chords wanted",
+    "communityLink": "Community →",
+    "wantedLead": "Know how to play one of these? Add the chords and help thousands of learners.",
+    "addChords": "+ Add chords",
+    "startTitle": "New to guitar? Start here",
+    "startLead": "Never played before? That’s fine. Do these three steps in order. Each one takes about ten minutes.",
+    "steps": {
+      "0": {
+        "title": "Tune your guitar",
+        "text": "Watch a short video, then use the free tuner. A guitar that is in tune sounds right from day one.",
+        "cta": "Watch and tune"
+      },
+      "1": {
+        "title": "Learn your first chords",
+        "text": "Level 0 shows you how to hold the guitar, then your first easy chords, one small goal at a time.",
+        "cta": "Start lesson 1"
+      },
+      "2": {
+        "title": "Play your first song",
+        "text": "Put your new chords together in a simple song. The site plays along to keep you in time.",
+        "cta": "Play the song"
+      }
+    },
+    "stageTitle": "Hear any chord",
+    "stageLead": "A chord is a few notes played together. Tap a chord name below to see where your fingers go on the guitar neck, and hear how it should sound."
+  },
+  "learn": {
+    "title": "Your learning path",
+    "lead": "Tick a lesson only when you've reached its goal. Each tick earns 20 points.",
+    "tab": "Level {n} · {title}",
+    "tabDone": "{done}/{total} done",
+    "levelLabel": "LEVEL {n}",
+    "markDone": "Mark “{title}” as done",
+    "goal": "Goal",
+    "openSong": "Open the song →",
+    "stuck": "Stuck? Quick fixes",
+    "chordsLink": "Chord library →",
+    "chordsLinkLead": "Look up any chord: where to put your fingers, and how it sounds.",
+    "glossary": "Guitar words explained",
+    "glossaryLead": "New words you’ll see in the lessons, in plain language."
+  },
+  "songs": {
+    "title": "Songs",
+    "db": {
+      "connecting": "Connecting to the shared library…",
+      "slow": "Showing built-in songs and songs saved on this device.",
+      "offline": "Offline preview · songs you add stay on this device",
+      "online": "{curated} curated · {community} from the community",
+      "error": "Could not reach the shared library. Showing built-in songs."
+    },
+    "search": "Search songs or artists",
+    "sort": "Sort",
+    "sortPop": "Popular first",
+    "sortNew": "Newest",
+    "sortAz": "A to Z",
+    "add": "+ Add a song",
+    "filter": {
+      "all": "All",
+      "si": "Sinhala",
+      "en": "English",
+      "beginner": "Beginner",
+      "chords": "Chords only",
+      "community": "Community",
+      "fav": "My songbook ★"
+    },
+    "emptyTitle": "Nothing here yet!",
+    "emptyText": "Try another filter, or be the first to add a song."
+  },
+  "player": {
+    "bpm": "{n} BPM",
+    "by": "by {name}",
+    "chordsOnly": "Chord progression only, one bar per chord. Listen to the original and play along. ",
+    "youtube": "Find it on YouTube ↗",
+    "community": " · Community transcription: check it by ear.",
+    "watch": "Watch ↗",
+    "keyDown": "Key down",
+    "keyUp": "Key up",
+    "play": "▶ Play along",
+    "stop": "■ Stop",
+    "speed": "Play-along speed",
+    "easy": "Easy shapes",
+    "smaller": "Smaller text",
+    "larger": "Larger text",
+    "saved": "★ Saved",
+    "save": "☆ Save",
+    "cho": "⇩ .cho",
+    "txt": "⇩ .txt",
+    "copy": "Copy",
+    "delete": "Delete",
+    "capoTip": "Capo tip",
+    "capoTipA": "Capo {n} turns this into ",
+    "capoTipB": " ({easy}/{total} easy shapes).",
+    "apply": "Apply",
+    "now": "Now",
+    "next": "Next",
+    "end": "end",
+    "tapHint": "Tap any chord to hear it.",
+    "toast": {
+      "saved": "Saved {name}",
+      "clipboard": "Copied to clipboard instead",
+      "noDownload": "Could not download here",
+      "capo": "Capo {n} applied",
+      "fav": "Added to your songbook",
+      "likeRefused": "Only contributors can like songs",
+      "copied": "Copied",
+      "copyBlocked": "Copy was blocked",
+      "finished": "Nice! Song finished"
+    },
+    "like": "Like this song ({n} likes)"
+  },
+  "add": {
+    "title": "Add a song",
+    "introA": "Put each chord in square brackets right before the syllable where it changes: ",
+    "introB": ". Have chords written above the lyrics? Paste them and press ",
+    "introConvert": "Convert",
+    "introC": ".",
+    "songTitle": "Song title",
+    "artist": "Artist",
+    "language": "Language",
+    "key": "Key",
+    "keyPh": "auto",
+    "capo": "Capo",
+    "tempo": "Tempo (BPM)",
+    "tempoPh": "e.g. 90",
+    "pattern": "Strum pattern",
+    "by": "Your name",
+    "byPh": "optional",
+    "video": "Video link",
+    "videoPh": "https://youtube.com/…",
+    "convert": "Convert chords-above-lyrics",
+    "template": "Insert template",
+    "chordsTemplate": "Chords-only template",
+    "bodyPh": "{c: Verse 1}\n[G]First line of [Em]words\n[C]Second line [D]here",
+    "templateText": "{c: Intro}\n[G] [Em] [C] [D]\n\n{c: Verse 1}\n[G]First line of the [Em]verse\n[C]Second line [D]here\n\n{c: Chorus}\n[C]Chorus line [D]one\n[G]Chorus line [Em]two",
+    "chordsTemplateText": "{c: Intro}\n| [G] | [Em] | [C] | [D] |\n\n{c: Verse}\n| [G] | [Em] | [C] | [D] |\n\n{c: Chorus}\n| [C] | [D] | [G] | [Em] |",
+    "rights": "This is my own arrangement and I'm sharing chords with only short lyric cues, or I have the songwriter's permission.",
+    "needTitle": "Please add the song title.",
+    "needChord": "Add at least one chord in [brackets]. Pasted chords above lyrics? Press Convert first.",
+    "needRights": "Please confirm the sharing note.",
+    "refused": "The shared library refused this (you may need Contributor access). Saved on this device instead.",
+    "publish": "Publish song",
+    "preview": "Live preview",
+    "previewEmpty": "Your sheet appears here as you type.",
+    "published": "Published to Songs",
+    "savedLocal": "Saved on this device",
+    "savedOffline": "Saved on this device (offline)",
+    "sentForReview": "Sent for review. Thanks! It appears for everyone once a moderator approves it.",
+    "limited": "You’ve shared a lot today. Please try again tomorrow."
+  },
+  "chords": {
+    "title": "Chords",
+    "lead": "Tap any chord to hear it. Type any name to see its shape.",
+    "namer": "Chord namer",
+    "namerLead": "Tap the frets you're holding (tap the left edge to mute or open a string). We'll tell you the chord's name.",
+    "namerLabel": "Tap frets to build a chord",
+    "hear": "Hear it",
+    "clear": "Clear",
+    "also": "also: {list}",
+    "notStandard": "Not a standard chord",
+    "search": "Find any chord, e.g. Ebm, C#7, Bbmaj7",
+    "status": {
+      "open": "open shape",
+      "easy": "easy version available",
+      "movable": "movable shape",
+      "unknown": "not recognised"
+    },
+    "noShape": "no shape",
+    "diagramLabel": "{name} chord",
+    "collections": {
+      "beginner": "Beginner",
+      "colour": "7th & colour",
+      "barre": "Barre",
+      "sinhala-keys": "Sinhala song keys"
+    }
+  },
+  "practice": {
+    "title": "Practice studio",
+    "lead": "Tools and games that turn practice into play.",
+    "tuner": "Tuner",
+    "tunerLead": "Tap a string to hear its target note, then turn the peg until yours matches.",
+    "strings": {
+      "0": "6th",
+      "1": "5th",
+      "2": "4th",
+      "3": "3rd",
+      "4": "2nd",
+      "5": "1st"
+    },
+    "ring": "Keep the note ringing",
+    "metronome": "Metronome",
+    "tempo": "Tempo",
+    "beatsPerBar": "Beats per bar",
+    "tap": "Tap tempo",
+    "strum": "Strum trainer",
+    "pattern": "Pattern",
+    "progression": "Progression",
+    "muteNote": "✕ is a muted “chuk”: lay your strumming palm on the strings as you strum.",
+    "strumNote": "↓ down, ↑ up, · keep the hand moving but miss the strings.",
+    "changes": "One-minute changes",
+    "changesLead": "Switch between two chords for 60 seconds. Tap the button (or press Space) each time you land one.",
+    "firstChord": "First chord",
+    "secondChord": "Second chord",
+    "ready": "Ready?",
+    "tapEach": "Tap each change",
+    "running": "{n} · {s}s",
+    "result": {
+      "one": "{n} change",
+      "other": "{n} changes"
+    },
+    "newBest": " · new best!",
+    "bestPerPair": "Best per pair · goal 30+",
+    "ear": "Ear trainer",
+    "earLead": "Listen to the chord and pick its name. This is how you learn to play songs by ear.",
+    "difficulty": "Difficulty",
+    "earLevels": {
+      "0": "Major or minor?",
+      "1": "G C D Em Am",
+      "2": "All open chords"
+    },
+    "playChord": "Play chord",
+    "nextChord": "Next chord",
+    "earStart": "Press Play to start.",
+    "earAsk": "Which one was it?",
+    "earYes": "Yes, {chord}! Streak {n}",
+    "earNo": "It was {chord}. Press Play for the next one.",
+    "major": "Major",
+    "minor": "Minor",
+    "fret": "Fretboard notes",
+    "fretLead": "Which note is the dot on? Knowing these unlocks barre chords and solos.",
+    "fretPick": "Pick the note.",
+    "fretYes": "Correct!",
+    "fretNo": "It's {note} (string {string}, fret {fret}).",
+    "capo": "Capo finder",
+    "capoLead": "Type a song's chords. We'll find the capo spot that gives you the easiest shapes.",
+    "capoEmpty": "Type chord names separated by spaces.",
+    "capoNone": "No capo needed",
+    "capoPlay": " → play ",
+    "log": "Practice log",
+    "streak": "day streak",
+    "week": "min this week",
+    "logToday": "Log today:",
+    "metroLead": "A steady click that helps you play in time. Start slow, then speed up.",
+    "strumLead": "Learn how to move your strumming hand to a beat, with sound.",
+    "moreTools": "More tools",
+    "moreToolsLead": "Ear trainer, fretboard notes and capo finder, for when you know the basics."
+  },
+  "community": {
+    "title": "Community",
+    "lead": "Find a guitar teacher near you, ask for the chords of a new release, and help others learn.",
+    "classes": "Guitar classes",
+    "cityFilter": "Filter by city",
+    "allCities": "All cities",
+    "listClass": "List your class",
+    "className": "Teacher or class name",
+    "city": "City",
+    "format": "Format",
+    "mode": {
+      "physical": "Physical",
+      "online": "Online",
+      "both": "Both"
+    },
+    "levels": "Levels",
+    "level": {
+      "beginner": "Beginner",
+      "all": "All levels",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "fee": "Monthly fee (LKR)",
+    "feePh": "optional",
+    "contact": "How to contact",
+    "contactPh": "WhatsApp, email or website",
+    "about": "About the class",
+    "aboutPh": "Style, days, what students learn",
+    "public": "Everything here is shown to everyone who opens the site.",
+    "post": "Post class",
+    "needName": "Please add a name and a way to contact you.",
+    "refused": "The shared board refused this (Contributor access needed). Saved on this device only.",
+    "posted": "Class posted",
+    "feeMonth": "LKR {fee}/month",
+    "contactLabel": "Contact:",
+    "noClasses": "No classes listed here yet. Are you a teacher? Be the first.",
+    "requests": "Song requests",
+    "requestsLead": "New song out? Ask for its chords. Vote for the ones you want most.",
+    "requestPh": "Song – Artist",
+    "ask": "Ask",
+    "vote": "▲ {n}",
+    "noRequests": "No requests yet.",
+    "requestPosted": "Request posted",
+    "voted": "Already voted",
+    "wanted": "Chords wanted",
+    "postedPending": "Sent for review. Your class appears once a moderator approves it.",
+    "limited": "That’s the limit for today. Please try again tomorrow.",
+    "publicModerated": "Everything here is shown to everyone who opens the site, once a moderator approves it.",
+    "tags": {
+      "trending": "Trending now",
+      "classic": "Classic",
+      "duet": "Duet",
+      "bilingual": "Sinhala & Tamil",
+      "pop": "Pop",
+      "ballad": "Ballad",
+      "newWave": "New wave",
+      "party": "Party"
+    }
+  },
+  "footer": {
+    "tagline": " · free guitar lessons from Sri Lanka",
+    "research": "Research: ",
+    "links": {
+      "fender": "Fender quit-rate study",
+      "fender2": "Fender research",
+      "gw": "Guitar World",
+      "compare": "Chord site comparison",
+      "chordpro": "ChordPro"
+    },
+    "note": "Popular songs show chord progressions only; find lyrics on licensed services and support the artists. Illustrations and starter songs are original to Thanuwa.",
+    "takedown": "Rights holder? Email takedown@thanuwa.lk and we’ll remove it.",
+    "nav": {
+      "about": "About",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "community": "Community"
+    },
+    "navLabel": "About Thanuwa"
+  },
+  "tour": {
+    "skip": "Skip tour",
+    "next": "Got it!",
+    "finish": "Finish",
+    "count": "{i} of {n}",
+    "done": "You’re all set"
+  },
+  "welcome": {
+    "bubble": {
+      "0": "I’m Thanu, your guitar buddy. Let’s set up your path.",
+      "1": "Great! Now, what music gets you excited?",
+      "2": "Last one. How much time do you have?"
+    },
+    "hello": "Ayubowan!",
+    "skip": "Skip setup",
+    "continue": "Continue",
+    "go": "Let’s go",
+    "ready": "Your path is ready",
+    "steps": {
+      "0": {
+        "q": "Have you played guitar before?",
+        "options": {
+          "0": {
+            "title": "Never touched one",
+            "sub": "We’ll start from how to hold it"
+          },
+          "1": {
+            "title": "I know a few chords",
+            "sub": "Skip the set-up basics"
+          },
+          "2": {
+            "title": "I can strum some songs",
+            "sub": "Start with rhythm and Baila"
+          },
+          "3": {
+            "title": "I play barre chords",
+            "sub": "Jump to barre and beyond"
+          }
+        }
+      },
+      "1": {
+        "q": "What do you want to play?",
+        "options": {
+          "si": {
+            "title": "Sinhala songs",
+            "sub": "Classics and new releases"
+          },
+          "en": {
+            "title": "English songs",
+            "sub": "Pop, rock and ballads"
+          },
+          "both": {
+            "title": "Both",
+            "sub": "A bit of everything"
+          },
+          "fingerstyle": {
+            "title": "Fingerstyle & solos",
+            "sub": "Arpeggios, picking and lead"
+          }
+        }
+      },
+      "2": {
+        "q": "How much time can you practise a day?",
+        "options": {
+          "10": {
+            "title": "10 minutes",
+            "sub": "Small and steady"
+          },
+          "20": {
+            "title": "20 minutes",
+            "sub": "The sweet spot"
+          },
+          "30": {
+            "title": "30 minutes",
+            "sub": "Faster progress"
+          }
+        }
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Colour theme",
+    "themeName": {
+      "mango": "Mango",
+      "coral": "Coral",
+      "lagoon": "Lagoon",
+      "lotus": "Lotus",
+      "sky": "Sky"
+    },
+    "themeLabel": "{name} theme",
+    "themeToast": "Theme: {name}",
+    "followDevice": "Light or dark follows your device.",
+    "language": "Language",
+    "tours": "Guided tours",
+    "showTours": "Show a walkthrough the first time I open each page",
+    "replay": "Replay tour for this page",
+    "resetTours": "Reset all tours",
+    "toursReset": "Tours will show again",
+    "journey": "Your journey",
+    "redo": "Redo the welcome setup",
+    "reset": "Reset my progress",
+    "resetConfirm": "Tap again to erase progress",
+    "resetDone": "Progress reset",
+    "account": "Your account",
+    "signedOut": "Not signed in. Progress is saved on this device.",
+    "openProfile": "Your profile",
+    "signIn": "Sign in",
+    "signedInAs": "Signed in as {name}"
+  },
+  "levels": {
+    "0": {
+      "title": "Get set up"
+    },
+    "1": {
+      "title": "First chords"
+    },
+    "2": {
+      "title": "Rhythm"
+    },
+    "3": {
+      "title": "Barre chords"
+    },
+    "4": {
+      "title": "Fingerstyle & lead"
+    },
+    "5": {
+      "title": "Mastery"
+    }
+  },
+  "lessons": {
+    "0a": {
+      "title": "Choose or fix your guitar",
+      "desc": "Nylon strings are gentler on fingertips; steel strings are brighter. What matters most is the action: strings should sit about 2.5–3 mm above the 12th fret. A guitar that is too hard to press is a hidden reason many people quit.",
+      "task": "Press string 1 at fret 1. If it needs real force or buzzes, ask a music shop for a setup."
+    },
+    "0b": {
+      "title": "Know your strings",
+      "desc": "Thickest to thinnest: E A D G B E (strings 6 to 1). Remember “Eddie Ate Dynamite, Good Bye Eddie”.",
+      "task": "Name each string out loud as you pluck it, five times without looking."
+    },
+    "0c": {
+      "title": "Tune up every time",
+      "desc": "An out-of-tune guitar makes right chords sound wrong, and that kills motivation.",
+      "task": "Tune all six strings with the Tuner.",
+      "linkLabel": "Watch how to tune"
+    },
+    "0d": {
+      "title": "Posture, thumb and pick",
+      "desc": "Sit tall with the guitar on your right leg. Thumb behind the neck, fingertips just behind the fret wire. Hold the pick between thumb and the side of your index finger.",
+      "task": "Play each open string 4 times with steady downstrokes, shoulders relaxed."
+    },
+    "1a": {
+      "title": "Em and Am",
+      "desc": "Two of the easiest chords and two of the most used in Sinhala ballads. Arch your fingers so every string rings.",
+      "task": "Pick every string of each chord one by one. All should ring clear."
+    },
+    "1b": {
+      "title": "E, A and D",
+      "desc": "E is the Am shape moved over one string. A packs three fingers into fret 2. D is a little triangle on the thin strings.",
+      "task": "Hold each chord, strum 4 times, lift your hand, repeat 10 times."
+    },
+    "1c": {
+      "title": "G and C",
+      "desc": "With G, C, D and Em you can play hundreds of songs in Sinhala and English.",
+      "task": "Strum G, C, D, Em, 4 times each, without stopping between them."
+    },
+    "1d": {
+      "title": "The one-minute change",
+      "desc": "Slow changes are the biggest early hurdle. Switch between two chords for a minute and count.",
+      "task": "Reach 30 changes a minute for Em↔Am and G↔C.",
+      "linkLabel": "Change timer"
+    },
+    "1e": {
+      "title": "Your first song",
+      "desc": "Amazing Grace uses only G, C and D, in slow 3/4 time.",
+      "task": "Play it through once without stopping, even if some chords are messy."
+    },
+    "2a": {
+      "title": "Count and strum all downs",
+      "desc": "Rhythm matters more than fancy chords. Listeners forgive wrong notes, not a wobbly beat.",
+      "task": "Strum G with 4 even downstrokes per bar at 60 beats per minute for 2 minutes.",
+      "linkLabel": "Metronome"
+    },
+    "2b": {
+      "title": "The pop pattern: D-DU-UDU",
+      "desc": "Keep your hand moving down and up like a pendulum. Only touch the strings when the pattern says so.",
+      "task": "Play it over G-Em-C-D at 70 beats per minute in the Strum trainer.",
+      "linkLabel": "Strum trainer"
+    },
+    "2c": {
+      "title": "3/4 and 6/8 feels",
+      "desc": "Many Sinhala classics and ballads move in threes. Count “1-2-3, 4-5-6” and lean on 1 and 4.",
+      "task": "Play the 6/8 ballad pattern over Am-F-G-Am cleanly for one minute."
+    },
+    "2d": {
+      "title": "The Baila groove",
+      "desc": "Baila is Sri Lanka’s party rhythm: a fast 6/8 swing with a muted “chuk” on the off-beats. Lay your strumming palm on the strings for the chuk.",
+      "task": "Play the Baila pattern over C-G7 at 100 beats per minute."
+    },
+    "2e": {
+      "title": "Capo and singing key",
+      "desc": "A capo lets you play easy shapes in any key. Songs in E♭m or C# become simple open chords.",
+      "task": "Use the Capo finder on a song and play it with the suggested capo.",
+      "linkLabel": "Capo finder"
+    },
+    "3a": {
+      "title": "Mini F, then full F",
+      "desc": "Everyone struggles with F. Start with the 4-string version, then grow it into the full barre. Roll your index finger slightly onto its bony side.",
+      "task": "Make the full F ring on all six strings 5 times in a row."
+    },
+    "3b": {
+      "title": "Bm and the A-shape barre",
+      "desc": "Bm is the A-minor shape with your index finger barring fret 2.",
+      "task": "Play G-D-Em-Bm-C cleanly at 70 beats per minute."
+    },
+    "3c": {
+      "title": "Movable shapes",
+      "desc": "An E-shape barre has its root on string 6, an A-shape on string 5. Slide them to play any major or minor chord.",
+      "task": "Find Gm, Cm and Ebm yourself, then check them in Chords.",
+      "linkLabel": "Chords"
+    },
+    "3d": {
+      "title": "Colour chords",
+      "desc": "Swap a plain chord for Dsus4, Cmaj7 or Am7 and a simple song suddenly sounds produced.",
+      "task": "Play D-Dsus4-D-Dsus2 as an intro to a song."
+    },
+    "3e": {
+      "title": "Power chords and palm muting",
+      "desc": "Two- and three-note shapes used in rock, great on electric guitar.",
+      "task": "Play an E5-G5-A5 riff with palm muting at 90 beats per minute."
+    },
+    "4a": {
+      "title": "Read tabs",
+      "desc": "Six lines are six strings, thinnest on top. Numbers are frets.",
+      "task": "Read and play a 4-bar intro from a tab without help."
+    },
+    "4b": {
+      "title": "Ballad arpeggio",
+      "desc": "Thumb plays the bass note, then fingers pluck strings 3-2-1. The sound of countless Sinhala song intros.",
+      "task": "Play Am-F-C-G with p-i-m-a-m-i at 70 beats per minute."
+    },
+    "4c": {
+      "title": "Travis picking",
+      "desc": "The thumb alternates between two bass strings while the fingers add a melody on top.",
+      "task": "Hold C and keep the alternating thumb steady for one minute."
+    },
+    "4d": {
+      "title": "Minor pentatonic box 1",
+      "desc": "Five notes that work over almost any rock, blues or pop solo. Start in A at fret 5.",
+      "task": "Play the box up and down at 80 beats per minute, two notes per beat."
+    },
+    "4e": {
+      "title": "Hammer-ons, pull-offs, slides, bends",
+      "desc": "These make single notes sing.",
+      "task": "Add one hammer-on, one slide and one bend to a 4-bar solo."
+    },
+    "5a": {
+      "title": "Keys and numbers",
+      "desc": "G-C-D-Em is I-IV-V-vi in G. Learn the numbers and you can transpose any song and guess chords before you hear them.",
+      "task": "Write I-IV-V-vi in C, D and A from memory."
+    },
+    "5b": {
+      "title": "Playing by ear",
+      "desc": "Find the song’s home note, then test the I, IV and V chords against the melody. The Ear trainer builds this.",
+      "task": "Work out a new Sinhala song by ear and add it to Songs.",
+      "linkLabel": "Ear trainer"
+    },
+    "5c": {
+      "title": "CAGED: one chord, five places",
+      "desc": "Every chord can be played in five shapes up the neck. This unlocks the whole fretboard.",
+      "task": "Play C in all five CAGED shapes."
+    },
+    "5d": {
+      "title": "Improvise",
+      "desc": "Loop a progression in the Strum trainer and solo over it with the pentatonic box.",
+      "task": "Improvise for 3 minutes without stopping."
+    },
+    "5e": {
+      "title": "Perform, record, teach",
+      "desc": "Playing for people is a skill of its own. A weekly recording is your most honest teacher.",
+      "task": "Record one full song and share your arrangement."
+    }
+  },
+  "problems": {
+    "0": {
+      "q": "My fingertips hurt",
+      "a": "Normal for the first 2–4 weeks while calluses form. Practise in short sessions, press only as hard as needed, right behind the fret. Lighter strings or nylon help."
+    },
+    "1": {
+      "q": "Chords buzz or sound muted",
+      "a": "Usually a finger touching the next string, or pressing too far from the fret. Arch your fingers and check each string one by one."
+    },
+    "2": {
+      "q": "My chord changes are too slow",
+      "a": "Do one-minute changes every day on your slowest pair. Most people double their score in two weeks."
+    },
+    "3": {
+      "q": "I can’t play the F chord",
+      "a": "Start with mini F, roll the index finger onto its side, keep the elbow close. Switch on Easy shapes in any song until it comes."
+    },
+    "4": {
+      "q": "My strumming sounds uneven",
+      "a": "Keep the strumming hand moving like a pendulum and practise with the Strum trainer at a slow tempo."
+    },
+    "5": {
+      "q": "I don’t feel I’m improving",
+      "a": "Look at your points, streak and chord-change scores. Progress you can’t feel day to day shows up there."
+    },
+    "6": {
+      "q": "I don’t have time",
+      "a": "Twenty focused minutes beat two random hours. Follow Today’s plan on the home page."
+    },
+    "7": {
+      "q": "The songs I love are too hard",
+      "a": "Transpose them, use the Capo tip, or switch on Easy shapes."
+    },
+    "8": {
+      "q": "Strings rust quickly (Sri Lanka humidity)",
+      "a": "Wipe strings after each session, keep the guitar in its bag with a silica gel pack, and expect to change steel strings every 2–3 months."
+    },
+    "9": {
+      "q": "Online chords are wrong or incomplete",
+      "a": "Songs here show where each chord falls, and the community can add better versions."
+    }
+  },
+  "patterns": {
+    "all-downs": "All downs (4/4)",
+    "pop": "Pop D-DU-UDU (4/4)",
+    "folk": "Folk D-DUD-DU (4/4)",
+    "waltz": "Waltz (3/4)",
+    "ballad-6-8": "Ballad 6/8",
+    "baila": "Baila 6/8 with mute",
+    "reggae": "Reggae off-beat (4/4)",
+    "arpeggio": "Arpeggio (4/4)"
+  },
+  "badges": {
+    "first": "First chord",
+    "week": "7-day streak",
+    "thirty": "30 changes",
+    "fchord": "Beat the F chord",
+    "ear": "Golden ear",
+    "share": "Song sharer",
+    "lvl1": "Level 1 complete",
+    "xp500": "500 points"
+  },
+  "cities": {
+    "colombo": "Colombo",
+    "gampaha": "Gampaha",
+    "negombo": "Negombo",
+    "kandy": "Kandy",
+    "galle": "Galle",
+    "matara": "Matara",
+    "kurunegala": "Kurunegala",
+    "jaffna": "Jaffna",
+    "anuradhapura": "Anuradhapura",
+    "batticaloa": "Batticaloa",
+    "ratnapura": "Ratnapura",
+    "badulla": "Badulla",
+    "online": "Online"
+  },
+  "tours": {
+    "home": {
+      "0": {
+        "title": "Start here",
+        "text": "New to guitar? Follow these three steps in order: tune, learn your first chords, play your first song."
+      },
+      "1": {
+        "title": "Pick up where you left off",
+        "text": "Your current level, next lesson, streak, points and badges live here."
+      },
+      "2": {
+        "title": "Today’s plan",
+        "text": "A short plan sized to the minutes you chose. Tick each step to earn points; finishing all four logs your practice."
+      },
+      "3": {
+        "title": "Popular songs",
+        "text": "Sinhala and English favourites. Tap one to open it with play-along, transpose and capo tools."
+      },
+      "4": {
+        "title": "Hear any chord",
+        "text": "Tap a chord name to see exactly where your fingers go, and hear how it should sound."
+      },
+      "5": {
+        "title": "Make it yours",
+        "text": "Change the colour theme and replay these tours any time from Settings."
+      }
+    },
+    "learn": {
+      "0": {
+        "title": "Six levels",
+        "text": "From setting up your guitar to playing by ear. Tap a level to see its lessons."
+      },
+      "1": {
+        "title": "One goal per lesson",
+        "text": "Read the lesson, practise, and tick the box only when you reach the goal."
+      },
+      "2": {
+        "title": "Tick when done",
+        "text": "Each tick gives you 20 points and moves your progress ring."
+      },
+      "3": {
+        "title": "Stuck?",
+        "text": "Quick fixes for the problems almost every learner hits."
+      }
+    },
+    "songs": {
+      "0": {
+        "title": "Search",
+        "text": "Find a song or artist, and sort by popularity, newest or A to Z."
+      },
+      "1": {
+        "title": "Filter",
+        "text": "Sinhala, English, beginner-friendly, community songs, or your own songbook."
+      },
+      "2": {
+        "title": "Open a song",
+        "text": "Each card shows the key, the first chords and the difficulty."
+      },
+      "3": {
+        "title": "Share chords",
+        "text": "Worked out a new song? Add it here so everyone can play it."
+      }
+    },
+    "player": {
+      "0": {
+        "title": "Change the key",
+        "text": "Move the song up or down to suit your voice. Every chord updates."
+      },
+      "1": {
+        "title": "Play along",
+        "text": "The site strums each chord in time and highlights it, so you can play along. Slow it down with the speed menu."
+      },
+      "2": {
+        "title": "Chord shapes",
+        "text": "All the chords in this song. Tap one to hear it. Turn on Easy shapes for simpler fingerings."
+      },
+      "3": {
+        "title": "Download",
+        "text": "Save the sheet as a ChordPro or text file, or copy it."
+      }
+    },
+    "add": {
+      "0": {
+        "title": "Song details",
+        "text": "Add the title, artist, language and key."
+      },
+      "1": {
+        "title": "Paste and convert",
+        "text": "Copied chords written above the lyrics? Paste them below and press Convert."
+      },
+      "2": {
+        "title": "Write the sheet",
+        "text": "Put chords in [brackets] before the syllable where they change. The preview updates live."
+      },
+      "3": {
+        "title": "Publish",
+        "text": "Your song appears for everyone, and you earn 30 points.",
+        "textModerated": "Moderators check it, then it appears for everyone. You earn 30 points for sharing."
+      }
+    },
+    "chords": {
+      "0": {
+        "title": "Chord namer",
+        "text": "Not sure what you’re playing? Tap the frets and we’ll name it."
+      },
+      "1": {
+        "title": "Any chord",
+        "text": "Type any chord name and we draw a shape for it."
+      },
+      "2": {
+        "title": "Collections",
+        "text": "Beginner chords, colour chords, barre chords, and keys common in Sinhala songs."
+      }
+    },
+    "practice": {
+      "0": {
+        "title": "Tuner",
+        "text": "Tune by ear against each string’s note, or use the microphone."
+      },
+      "1": {
+        "title": "Metronome",
+        "text": "Keep steady time. Tap tempo to match a song."
+      },
+      "2": {
+        "title": "Strum trainer",
+        "text": "Learn real patterns, including Baila and 6/8 ballads, with sound."
+      },
+      "3": {
+        "title": "One-minute changes",
+        "text": "The fastest fix for slow chord changes. Your best scores are saved."
+      },
+      "4": {
+        "title": "More tools",
+        "text": "Ear trainer, fretboard notes and capo finder are here when you’re ready for them."
+      },
+      "5": {
+        "title": "Practice log",
+        "text": "Log minutes to grow your streak."
+      }
+    },
+    "community": {
+      "0": {
+        "title": "Find a teacher",
+        "text": "Browse guitar classes by city, or list your own if you teach."
+      },
+      "1": {
+        "title": "Request songs",
+        "text": "Ask for chords to new releases and vote for the ones you want most."
+      }
+    }
+  },
+  "status": {
+    "pending": "Pending review",
+    "approved": "Approved",
+    "rejected": "Not approved",
+    "taken_down": "Taken down",
+    "pendingHelp": "Only you can see this until a moderator approves it.",
+    "rejectedHelp": "A moderator didn’t approve this. You can edit it and send it again.",
+    "taken_downHelp": "This was taken down and is hidden from everyone.",
+    "note": "Moderator’s note: “{note}”"
+  },
+  "auth": {
+    "title": "Sign in",
+    "reason": {
+      "share": "Sign in to share your song with the community",
+      "class": "Sign in to list your class",
+      "request": "Sign in to request a song",
+      "like": "Sign in to like songs",
+      "vote": "Sign in to vote for requests",
+      "report": "Sign in to report a problem",
+      "account": "Sign in to keep your progress on every device"
+    },
+    "lead": "Your lessons, points, streak and songbook follow you to any phone or computer. No password needed.",
+    "google": "Continue with Google",
+    "or": "or",
+    "email": "Email address",
+    "emailPh": "you@example.com",
+    "phone": "Mobile number",
+    "phonePh": "077 123 4567",
+    "useEmail": "Use email instead",
+    "usePhone": "Use a mobile number instead",
+    "sendCode": "Send me a code",
+    "sending": "Sending…",
+    "codeSentEmail": "We sent a 6-digit code to {to}. It can take a minute; check spam too.",
+    "codeSentPhone": "We sent a 6-digit code by SMS to {to}.",
+    "code": "6-digit code",
+    "verify": "Sign in",
+    "verifying": "Checking…",
+    "back": "Change",
+    "resend": "Send a new code",
+    "skip": "Save on this device only",
+    "privacy": "We only use your email or number to sign you in. Your name is shown on what you share; nothing else is public.",
+    "welcome": "Signed in. Welcome, {name}!",
+    "signedOut": "Signed out. Your progress is safe in your account.",
+    "problem": {
+      "invalidEmail": "Please type a full email address.",
+      "invalidPhone": "Please type a mobile number, like 077 123 4567.",
+      "badCode": "That code didn’t work. Check it, or send a new one.",
+      "tooMany": "Too many tries. Please wait a few minutes and try again.",
+      "offline": "Can’t reach Thanuwa. Check your connection.",
+      "failed": "Something went wrong. Please try again.",
+      "smsOff": "Sign-in by SMS isn’t available yet. Please use your email."
+    },
+    "unavailable": "Accounts aren’t switched on for this copy of Thanuwa yet. Everything is saved on this device.",
+    "demoCode": "Demo: your code is {code}. On the live site it arrives by email or SMS.",
+    "demoNote": "Demo mode: accounts are kept in this browser only, until Thanuwa’s server is switched on.",
+    "codeDemo": "Signing in as {to}."
+  },
+  "profile": {
+    "title": "Your profile",
+    "signedOutLead": "Sign in to keep your progress safe and see it on any device. Until then, it’s saved on this phone or computer.",
+    "signIn": "Sign in",
+    "name": "Your name",
+    "namePh": "Shown on songs you share",
+    "city": "City",
+    "cityNone": "Not set",
+    "bio": "About you",
+    "bioPh": "e.g. Learning Baila strumming on weekends",
+    "save": "Save profile",
+    "saved": "Profile saved",
+    "saveFailed": "Couldn’t save. Please try again.",
+    "member": "Member since {date}",
+    "role": {
+      "user": "Learner",
+      "moderator": "Moderator",
+      "admin": "Admin"
+    },
+    "stats": {
+      "xp": "points",
+      "level": "Level",
+      "streak": "Day streak",
+      "lessons": "Lessons done",
+      "minutes": "Minutes practised",
+      "best": "Best changes"
+    },
+    "badges": "Badges",
+    "noBadges": "Finish your first lesson to earn a badge.",
+    "mySongs": "Songs you shared",
+    "noSongs": "You haven’t shared a song yet.",
+    "addSong": "+ Add a song",
+    "myClasses": "Your classes",
+    "favourites": "Your songbook",
+    "noFavourites": "Tap ☆ Save on a song to keep it here.",
+    "account": "Account",
+    "signedInWith": "Signed in with {how}",
+    "how": {
+      "google": "Google",
+      "email": "email",
+      "phone": "mobile number"
+    },
+    "signOut": "Sign out",
+    "delete": "Delete my account",
+    "deleteConfirm": "Type DELETE to confirm. This removes your profile and progress for good. Songs you shared stay, without your name.",
+    "deleteButton": "Delete for good",
+    "deleted": "Your account was deleted.",
+    "moderation": "Moderation",
+    "openAdmin": "Open the moderation page",
+    "deleteWord": "DELETE"
+  },
+  "report": {
+    "button": "Report",
+    "buttonLabel": "Report a problem with “{title}”",
+    "title": "Report a problem",
+    "why": "What’s wrong?",
+    "reasons": {
+      "copyright": "It copies lyrics or music without permission",
+      "wrong_chords": "The chords are wrong",
+      "spam": "Spam or advertising",
+      "offensive": "Offensive or hateful",
+      "personal_info": "It shares someone’s private details",
+      "other": "Something else"
+    },
+    "details": "Details (optional)",
+    "detailsPh": "e.g. which line, or a link to the original",
+    "takedown": "Rights holders can also email takedown@thanuwa.lk. We act quickly.",
+    "send": "Send report",
+    "thanks": "Thanks. A moderator will look at it.",
+    "limited": "You’ve sent a lot of reports today. Please try again tomorrow.",
+    "failed": "Couldn’t send the report. Please try again."
+  },
+  "admin": {
+    "title": "Moderation",
+    "lead": "Check new songs and classes, act on reports, and look after the community.",
+    "signIn": "Sign in with a moderator account to open this page.",
+    "notAllowed": "Only moderators can open this page.",
+    "loading": "Loading…",
+    "tabs": {
+      "songs": "Pending songs",
+      "classes": "Pending classes",
+      "reports": "Reports",
+      "requests": "Requests",
+      "messages": "Messages",
+      "users": "Users",
+      "log": "Log"
+    },
+    "by": "by {name}",
+    "lyricLines": "{n} lyric lines",
+    "chords": "{n} chords",
+    "flag": {
+      "long_lyrics": "Long lyrics: check copyright",
+      "possible_duplicate": "Possible duplicate",
+      "unknown_link": "Non-YouTube link",
+      "reported": "Reported by several people"
+    },
+    "video": "Video link",
+    "editBody": "Edit the song text",
+    "note": "Note to the person who shared it",
+    "notePh": "e.g. Please add only the chords for the chorus",
+    "approve": "Approve",
+    "reject": "Reject",
+    "takeDown": "Take down",
+    "dismiss": "Dismiss (keep it)",
+    "edit": "Edit text",
+    "doneEditing": "Done editing",
+    "checkDupes": "Check duplicates",
+    "noDupes": "No similar approved songs.",
+    "emptySongs": "No songs waiting. 🎉",
+    "emptyClasses": "No classes waiting.",
+    "emptyReports": "No open reports.",
+    "emptyRequests": "No open requests.",
+    "target": {
+      "song": "Song",
+      "class": "Class",
+      "request": "Request"
+    },
+    "openReports": "{n} open reports",
+    "featureLabel": "Label, e.g. Trending now",
+    "feature": "Feature",
+    "fulfil": "Mark fulfilled",
+    "remove": "Remove",
+    "searchUsers": "Search by name or email",
+    "role": "Role",
+    "ban": "Ban",
+    "unban": "Unban",
+    "banned": "Banned",
+    "saved": "Saved",
+    "failed": "That didn’t work. Please try again.",
+    "done": {
+      "approve": "Approved",
+      "reject": "Rejected",
+      "take_down": "Taken down",
+      "restore": "Restored",
+      "edit": "Saved",
+      "remove": "Removed",
+      "fulfil": "Marked fulfilled",
+      "feature": "Featured"
+    },
+    "noMessages": "No new messages.",
+    "markHandled": "Mark as handled"
+  },
+  "pwa": {
+    "updateReady": "A new version of Thanuwa is ready.",
+    "reload": "Load it"
+  },
+  "tuner": {
+    "useMic": "🎤 Use mic",
+    "stop": "Stop listening",
+    "useTones": "Use reference tones",
+    "listening": "Listening…",
+    "pluck": "Pluck one string",
+    "cents": "cents",
+    "ok": "in tune",
+    "flat": "too low: tighten the peg",
+    "sharp": "too high: loosen the peg",
+    "a4": "A =",
+    "problem": {
+      "denied": "Thanuwa could not use the microphone. Allow it in your browser settings, or tune by ear with the reference tones.",
+      "nomic": "No microphone was found. Tune by ear with the reference tones.",
+      "unsupported": "This browser cannot use the microphone. Tune by ear with the reference tones.",
+      "failed": "The microphone could not start. Tune by ear with the reference tones."
+    },
+    "guide": "▶ How to tune (video)"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "lead": "Thanuwa is free and has no adverts. We keep as little about you as we can.",
+    "device": {
+      "title": "On your device",
+      "text": "Your progress, points, songbook, practice log and settings are kept in your browser’s storage. Nothing is sent anywhere unless you sign in. Clearing your browser data, or Settings → Reset my progress, removes it."
+    },
+    "account": {
+      "title": "If you sign in",
+      "text": "We keep your email address or phone number (to send sign-in codes), the name, city and short bio you choose, your progress, and the songs, classes and requests you share. Only the name and city are public. Data is stored by Supabase in Mumbai. Your profile page has a button that deletes your account and everything in it straight away."
+    },
+    "mic": {
+      "title": "The microphone",
+      "text": "The tuner listens only while it is open and measures pitch on your device. Sound is never recorded or sent anywhere."
+    },
+    "analytics": {
+      "title": "Visit counts",
+      "text": "We count page visits and a few anonymous events (such as “lesson finished”) with Umami. It uses no cookies, stores no IP address and respects Do Not Track."
+    },
+    "errors": {
+      "title": "Error reports",
+      "text": "When something breaks, a report with the error and the page (without your name, email, phone or search words) goes to Sentry so we can fix it."
+    },
+    "rights": {
+      "title": "Questions and takedowns",
+      "text": "Email hello@thanuwa.lk about your data, or takedown@thanuwa.lk if you hold the rights to something shared here."
+    }
+  },
+  "pages": {
+    "about": {
+      "title": "About Thanuwa",
+      "lead": "A free guitar school made in Sri Lanka, for everyone who has ever wanted to play the songs they love.",
+      "sections": {
+        "0": {
+          "title": "Why we built it",
+          "text": "Nine in ten beginners give up within a year, usually in the first few weeks. Most quit because they feel stuck, or because lessons and songs are behind a paywall or only in English. Thanuwa gives you one clear goal per lesson, Sinhala and English songs, and practice that feels like a game."
+        },
+        "1": {
+          "title": "What you get",
+          "text": "A six-level path from holding the guitar to barre chords and fingerstyle, songs with chords you can transpose and play along with, a chord library and chord namer, a microphone tuner, metronome, strum trainer with Baila 6/8, chord-change drills, an ear trainer and a fretboard quiz."
+        },
+        "2": {
+          "title": "Always free",
+          "text": "Every lesson and tool is free. There are no adverts and no paid tier. Popular songs show chord progressions only, so artists and songwriters keep their rights; we link to the original so you can listen and support them."
+        },
+        "3": {
+          "title": "Made with the community",
+          "text": "Players across Sri Lanka add songs, request chords and list their classes. Every shared song is checked by a moderator before it goes public."
+        },
+        "4": {
+          "title": "Who we are",
+          "text": "Thanuwa (“melody” in Sinhala) is an independent project from Sri Lanka. Write to us any time from the Contact page."
+        }
+      }
+    },
+    "faq": {
+      "title": "Questions and answers",
+      "lead": "Quick answers to what people ask most. Can’t find yours? Use the Contact page.",
+      "sections": {
+        "0": {
+          "title": "Is Thanuwa really free?",
+          "text": "Yes. Every lesson, song and tool is free, with no adverts. You don’t even need an account to start."
+        },
+        "1": {
+          "title": "Do I need an account?",
+          "text": "No. Your progress is saved on your device. Create a free account to keep your progress, points and songbook on every phone and computer, and to share songs and classes."
+        },
+        "2": {
+          "title": "How do I sign up or log in?",
+          "text": "Tap Sign in at the top right of any page. Enter your email (or mobile number) and type the 6-digit code you receive. The first time, this creates your account. No password needed."
+        },
+        "3": {
+          "title": "How do I log out?",
+          "text": "Tap your name at the top right, then Sign out. Your progress stays saved in your account for next time."
+        },
+        "4": {
+          "title": "What guitar do I need?",
+          "text": "Any acoustic or electric guitar with six strings. Tune it with the tuner on the Practice page first. First time? Open the “How to tune your guitar” guide with its step-by-step video."
+        },
+        "5": {
+          "title": "How much should I practise?",
+          "text": "Twenty minutes a day is the sweet spot. The home page builds a daily plan around the time you choose."
+        },
+        "6": {
+          "title": "Why do some songs only show chords?",
+          "text": "Lyrics belong to the songwriters. For popular songs we show the chord progression and link to the original, so you can play along and support the artist."
+        },
+        "7": {
+          "title": "Can I add a song?",
+          "text": "Yes. Go to Songs → + Add a song. Paste or type the chords (ChordPro format works too). A moderator checks it before it becomes public."
+        },
+        "8": {
+          "title": "I teach guitar. Can I list my classes?",
+          "text": "Yes. Go to Community → Find a teacher or class and add your class with your city and contact details."
+        },
+        "9": {
+          "title": "Does it work offline?",
+          "text": "Yes. Once you have opened Thanuwa, you can install it on your phone (Add to Home screen) and use lessons, songs and tools without internet."
+        },
+        "10": {
+          "title": "Which languages are there?",
+          "text": "English, Sinhala and Tamil. Choose in ⚙ Settings → Language."
+        },
+        "11": {
+          "title": "How do I delete my account?",
+          "text": "Open your profile and tap Delete account. Everything is removed straight away."
+        }
+      }
+    },
+    "terms": {
+      "title": "Terms of use",
+      "lead": "The simple rules for using Thanuwa. By using the site you agree to them.",
+      "sections": {
+        "0": {
+          "title": "Using Thanuwa",
+          "text": "Thanuwa is free for personal learning. Please don’t copy the site, its lessons or illustrations to sell them, and don’t use automated tools to download the song library."
+        },
+        "1": {
+          "title": "Your account",
+          "text": "Keep your email or phone secure; anyone who can read your sign-in codes can use your account. You can delete your account at any time from your profile."
+        },
+        "2": {
+          "title": "What you share",
+          "text": "When you share a song, class or request, you confirm you have the right to share it and you let Thanuwa show it on the site. Only share chords you worked out yourself or that you have permission to share. Don’t post full lyrics of copyrighted songs, personal information, or anything offensive."
+        },
+        "3": {
+          "title": "Moderation",
+          "text": "Moderators may edit, hide or remove anything shared, and may block accounts that break these rules. Anyone can report content with the Report button."
+        },
+        "4": {
+          "title": "Copyright",
+          "text": "If you own the rights to something on Thanuwa and want it removed, email takedown@thanuwa.lk with a link. We act quickly."
+        },
+        "5": {
+          "title": "No warranty",
+          "text": "We work hard to keep Thanuwa accurate and available, but it is provided as it is. Practise safely and take breaks."
+        },
+        "6": {
+          "title": "Changes",
+          "text": "We may update these terms. The date of the latest change is shown at the bottom of this page."
+        },
+        "7": {
+          "title": "Last updated",
+          "text": "21 December 2026."
+        }
+      }
+    },
+    "contact": {
+      "title": "Contact us",
+      "lead": "Questions, ideas, a song you want, or something not working? We read every message.",
+      "name": "Your name",
+      "email": "Your email",
+      "topic": "About",
+      "message": "Message",
+      "topics": {
+        "question": "A question",
+        "feedback": "Ideas and feedback",
+        "bug": "Something isn’t working",
+        "song": "A song request",
+        "rights": "Copyright or takedown",
+        "teach": "Listing my classes",
+        "other": "Something else"
+      },
+      "send": "Send message",
+      "sending": "Sending…",
+      "result": {
+        "sent": "Thank you! Your message has been sent. We usually reply within two days.",
+        "mail": "Your email app has opened with your message. Press Send there to send it to {email}.",
+        "limited": "You’ve sent several messages today. Please try again tomorrow, or email {email}.",
+        "offline": "The message could not be sent. Check your connection, or email {email}.",
+        "invalid": "Please add your name, a valid email and a message of at least 10 characters."
+      },
+      "otherTitle": "Other ways to reach us",
+      "emailUs": "Email:",
+      "rights": "Rights holders: email takedown@thanuwa.lk with a link to the page, and we’ll remove it.",
+      "reply": "We reply in English, Sinhala or Tamil."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "lead": "This page has moved or never existed. Let’s get you back to playing.",
+      "home": "Go to the home page",
+      "songs": "Browse songs",
+      "contact": "Contact us"
+    },
+    "tuning": {
+      "title": "How to tune your guitar",
+      "lead": "A short video and eight simple steps. No experience needed: just your guitar and this page.",
+      "videoLabel": "Video: how to tune your guitar, step by step",
+      "videoNote": "The video is spoken in English, with subtitles in English, Sinhala and Tamil. Use the CC button to choose.",
+      "openTuner": "Open the tuner →",
+      "steps": {
+        "0": {
+          "title": "Get ready",
+          "text": "Sit in a quiet room with the guitar on your lap, the thickest string nearest your face. Keep this page open on your phone or computer."
+        },
+        "1": {
+          "title": "Meet the six strings",
+          "text": "From the thickest to the thinnest they are E, A, D, G, B and e. The thickest is string 6 and the thinnest is string 1. Both E strings play the note E."
+        },
+        "2": {
+          "title": "Find the pegs",
+          "text": "Every string is wound around a tuning peg on the head of the guitar. Follow a string with your finger to find its peg. Tightening the string makes the note higher; loosening it makes the note lower."
+        },
+        "3": {
+          "title": "Open the tuner",
+          "text": "Go to Practice, find the Tuner and tap “Use mic”. When your browser asks, choose Allow. The tuner listens only on your device; nothing is recorded."
+        },
+        "4": {
+          "title": "Pluck one string",
+          "text": "Start with the thickest string, the low E. Pluck it once without pressing any fret, and let it ring."
+        },
+        "5": {
+          "title": "Read the needle",
+          "text": "Needle on the left and “too low”: tighten the peg a little. On the right and “too high”: loosen it a little. In the middle and green: that string is in tune."
+        },
+        "6": {
+          "title": "Small turns, then pluck again",
+          "text": "Turn the peg only a little each time, then pluck again and look. If you go past the note, go a little lower and come back up to it: the string stays in tune better."
+        },
+        "7": {
+          "title": "Repeat, then check all six",
+          "text": "Tune A, D, G, B and the thin e the same way. Then check all six strings once more, because tuning one string can pull the others a little."
+        }
+      },
+      "noMic": {
+        "title": "No microphone?",
+        "text": "Tap a string button in the Tuner to hear the note it should make. Pluck your string and turn its peg until both sound the same."
+      },
+      "safety": {
+        "title": "Turn gently",
+        "text": "If the note gets much higher than it should, stop and loosen the string. A string tuned far too high can snap."
+      },
+      "art": {
+        "strings": "The six strings from the thickest, string 6 (E), to the thinnest, string 1 (e), each going to its own peg",
+        "peg": "Turning a peg one way tightens the string and raises the note; the other way loosens it and lowers the note",
+        "tighten": "Tighten = higher",
+        "loosen": "Loosen = lower",
+        "meter": "The tuner needle: left is too low, the middle is in tune, right is too high",
+        "tooLow": "too low",
+        "inTune": "in tune",
+        "tooHigh": "too high"
+      }
+    }
+  },
+  "sheet": {
+    "sections": {
+      "verse": "Verse",
+      "chorus": "Chorus",
+      "intro": "Intro",
+      "outro": "Outro",
+      "bridge": "Bridge",
+      "prechorus": "Pre-chorus",
+      "solo": "Solo",
+      "instrumental": "Instrumental",
+      "interlude": "Interlude",
+      "riff": "Riff",
+      "ending": "Ending"
+    }
+  },
+  "days": {
+    "0": "Sun",
+    "1": "Mon",
+    "2": "Tue",
+    "3": "Wed",
+    "4": "Thu",
+    "5": "Fri",
+    "6": "Sat"
+  },
+  "brand": {
+    "name": "thanuwa"
+  },
+  "glossary": {
+    "chord": {
+      "term": "Chord",
+      "text": "Two or more notes played together. Songs are built from a few chords, such as G, C and D."
+    },
+    "strum": {
+      "term": "Strum",
+      "text": "Brushing your hand or pick across all the strings at once, down (↓) or up (↑)."
+    },
+    "fret": {
+      "term": "Fret",
+      "text": "The thin metal bars across the guitar neck. “Fret 2” means press just behind the second bar."
+    },
+    "tuning": {
+      "term": "Tuning",
+      "text": "Turning the pegs at the top of the guitar so each string plays the right note. Do it every time you play."
+    },
+    "tempo": {
+      "term": "Tempo (BPM)",
+      "text": "How fast the music goes, counted in beats per minute (BPM). 60 BPM is one beat every second."
+    },
+    "capo": {
+      "term": "Capo",
+      "text": "A small clamp you put across the neck. It lets you play a song in a higher key with the same easy chord shapes."
+    },
+    "arpeggio": {
+      "term": "Arpeggio",
+      "text": "Playing the notes of a chord one string at a time instead of all together."
+    },
+    "barre": {
+      "term": "Barre chord",
+      "text": "A chord where one finger presses all the strings at the same fret. Harder, so it comes later (Level 3)."
+    }
+  }
+}

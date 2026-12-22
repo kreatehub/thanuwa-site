@@ -1,0 +1,271 @@
+/* Copied verbatim from the prototype (style block 3 of 11). Keep pixel parity. */
+.hero {
+  background: var(--sky);
+  position: relative;
+  overflow: hidden;
+  padding: 40px 0 0;
+}
+.hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 20px;
+  align-items: end;
+}
+.hero h1 {
+  font-size: clamp(42px, 6vw, 72px);
+  line-height: 0.98;
+}
+.hero h1 .hl {
+  display: inline-block;
+  background: var(--a);
+  color: var(--ai);
+  padding: 0 12px;
+  border: var(--bw) solid var(--ol);
+  border-radius: 14px;
+  transform: rotate(-2deg);
+  box-shadow: 4px 4px 0 var(--ol);
+}
+.hero .lead {
+  font-size: 19px;
+  max-width: 44ch;
+  margin: 16px 0 22px;
+  font-weight: 700;
+}
+.sticker {
+  display: inline-block;
+  font-weight: 900;
+  font-size: 14px;
+  padding: 4px 12px;
+  border: var(--bw) solid var(--ol);
+  border-radius: 999px;
+  background: var(--pp);
+  box-shadow: 3px 3px 0 var(--ol);
+  transform: rotate(-3deg);
+  margin-bottom: 14px;
+}
+.facts {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 24px 0 34px;
+}
+.facts div {
+  padding: 8px 14px;
+  border: var(--bw) solid var(--ol);
+  border-radius: 16px;
+  background: var(--pp);
+  box-shadow: 3px 3px 0 var(--ol);
+}
+.facts div:nth-child(2) {
+  transform: rotate(2deg);
+}
+.facts div:nth-child(3) {
+  transform: rotate(-1.5deg);
+}
+.facts b {
+  font-family: 'Lilita One';
+  font-size: 24px;
+  font-weight: 400;
+  margin-right: 4px;
+}
+.scene {
+  position: relative;
+  height: 440px;
+}
+.scene svg {
+  position: absolute;
+  overflow: visible;
+}
+.scene .m {
+  width: 230px;
+  height: 306px;
+  left: 50%;
+  bottom: 34px;
+  margin-left: -105px;
+}
+.scene .sunx {
+  width: 120px;
+  height: 120px;
+  right: 8px;
+  top: 0;
+}
+.scene .pa {
+  width: 150px;
+  height: 222px;
+  left: -6px;
+  bottom: 30px;
+}
+.scene .c1 {
+  width: 130px;
+  height: 64px;
+  left: 18%;
+  top: 24px;
+  animation: drift 16s ease-in-out infinite alternate;
+}
+.scene .c2 {
+  width: 90px;
+  height: 44px;
+  right: 30%;
+  top: 110px;
+  animation: drift 12s ease-in-out infinite alternate-reverse;
+}
+.scene .n {
+  width: 34px;
+  height: 50px;
+  animation: float 4s ease-in-out infinite;
+}
+.scene .n1 {
+  left: 24%;
+  top: 150px;
+  color: #ff7eb6;
+}
+.scene .n2 {
+  right: 14%;
+  top: 170px;
+  color: #19c3a6;
+  animation-delay: -1.5s;
+}
+.scene .n3 {
+  left: 36%;
+  top: 80px;
+  color: #ffc93c;
+  animation-delay: -2.6s;
+  width: 26px;
+}
+@keyframes drift {
+  to {
+    transform: translateX(40px);
+  }
+}
+@keyframes float {
+  0% {
+    transform: translateY(10px) rotate(-8deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-60px) rotate(10deg);
+    opacity: 0;
+  }
+}
+.sea {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 70px;
+  width: 100%;
+}
+@media (max-width: 900px) {
+  .hero .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scene {
+    height: 330px;
+  }
+  .scene .m {
+    width: 170px;
+    height: 226px;
+    margin-left: -80px;
+  }
+  .scene .pa {
+    width: 110px;
+    height: 162px;
+  }
+  .scene .sunx {
+    width: 90px;
+    height: 90px;
+  }
+}
+.stage {
+  background: #2b1a12;
+  border: var(--bw) solid var(--ol);
+  border-radius: 26px;
+  padding: 16px;
+  box-shadow: 6px 6px 0 var(--ol);
+  color: #fff;
+  margin-top: -10px;
+  position: relative;
+  z-index: 2;
+}
+.stage svg {
+  width: 100%;
+  display: block;
+}
+.stage .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.stage .top b {
+  font-family: 'Lilita One';
+  font-weight: 400;
+  font-size: 34px;
+  color: var(--a);
+}
+.stage .top span {
+  color: #f3d9c4;
+  font-weight: 800;
+}
+.pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.pills button {
+  min-width: 56px;
+  min-height: 46px;
+  border-radius: 14px;
+  border: var(--bw) solid var(--ol);
+  background: #fff8ec;
+  color: #1b1b1f;
+  font-family: 'Lilita One';
+  font-size: 19px;
+  box-shadow: 3px 3px 0 #000;
+  transition: transform 0.15s;
+}
+.pills button:hover {
+  transform: rotate(-4deg) translateY(-2px);
+}
+.pills button.on {
+  background: var(--a);
+  transform: translateY(-4px) rotate(-3deg);
+}
+.str {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.vib {
+  animation: vib 0.6s linear;
+}
+@keyframes vib {
+  20% {
+    transform: translateY(2px);
+  }
+  40% {
+    transform: translateY(-1.8px);
+  }
+  60% {
+    transform: translateY(1.2px);
+  }
+  80% {
+    transform: translateY(-0.6px);
+  }
+}
+.dot {
+  animation: pop 0.4s cubic-bezier(0.3, 1.8, 0.5, 1) both;
+}
+@keyframes pop {
+  from {
+    transform: scale(0);
+  }
+  to {
+    transform: scale(1);
+  }
+}
