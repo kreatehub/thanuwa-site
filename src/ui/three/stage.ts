@@ -22,6 +22,16 @@ const stringX = (i: number, y: number) => {
   return -spread + (i * 2 * spread) / 5;
 };
 
+/**
+ * True when the browser draws 3D without a graphics chip. That is far too slow for animation,
+ * so those visitors get the normal drawings instead.
+ */
+function softwareOnly(gl: WebGLRenderingContext | WebGL2RenderingContext) {
+  const info = gl.getExtension('WEBGL_debug_renderer_info');
+  const name = String(info ? gl.getParameter(info.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER));
+  return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
+}
+
 export function mountScene(host: HTMLElement, kind: SceneKind, opts: { reducedMotion: boolean }): Mounted | null {
   let renderer: THREE.WebGLRenderer;
   try {
@@ -29,7 +39,12 @@ export function mountScene(host: HTMLElement, kind: SceneKind, opts: { reducedMo
   } catch {
     return null;
   }
-  if (!renderer.getContext()) return null;
+  const gl = renderer.getContext();
+  if (!gl || (softwareOnly(gl) && localStorage.getItem('tz-3d') !== 'force')) {
+    renderer.dispose();
+    renderer.forceContextLoss();
+    return null;
+  }
   const big = kind === 'hero';
   renderer.setPixelRatio(Math.min(devicePixelRatio, big ? 2 : 1.75));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -275,7 +290,11 @@ export function mountScene(host: HTMLElement, kind: SceneKind, opts: { reducedMo
   let last = performance.now();
   let t = 0;
   const render = () => renderer.render(scene, camera);
+  // Header scenes run at 30 frames a second; the home guitar at the screen's full rate.
+  const minGap = big ? 0 : 1000 / 30 - 2;
   const loop = (now: number) => {
+    raf = requestAnimationFrame(loop);
+    if (now - last < minGap) return;
     const dt = Math.min(0.05, (now - last) / 1000);
     last = now;
     t += dt;
@@ -283,7 +302,6 @@ export function mountScene(host: HTMLElement, kind: SceneKind, opts: { reducedMo
     rig.rotation.y += (Math.max(-1, Math.min(1, tx)) * 0.18 - rig.rotation.y) * 0.05;
     rig.rotation.x += (Math.max(-1, Math.min(1, ty)) * 0.08 - rig.rotation.x) * 0.05;
     render();
-    raf = requestAnimationFrame(loop);
   };
   const start = () => {
     if (running || opts.reducedMotion || document.hidden) return;

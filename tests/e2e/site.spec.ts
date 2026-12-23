@@ -181,6 +181,8 @@ test('beginner path: start-here steps, short menu, word list and more tools', as
 test('the home hero shows the realistic 3D guitar where WebGL is available', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
+  // Test machines have no graphics chip, so the 3D is forced on here.
+  await page.addInitScript(() => localStorage.setItem('tz-3d', 'force'));
   await page.goto('/');
   const webgl = await page.evaluate(() => !!document.createElement('canvas').getContext('webgl2'));
   if (webgl) {
@@ -196,6 +198,7 @@ test('every page header shows its realistic 3D scene where WebGL is available', 
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await setup(page);
+  await page.addInitScript(() => localStorage.setItem('tz-3d', 'force'));
   const scenes = { learn: 'fretboard', songs: 'strum', practice: 'metronome', tuning: 'headstock', about: 'guitar' };
   for (const [path, kind] of Object.entries(scenes)) {
     await page.goto(`/${path}`);
