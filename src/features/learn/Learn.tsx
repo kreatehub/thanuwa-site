@@ -34,7 +34,7 @@ export function Learn() {
   const count = lv.lessons.filter((l) => d.has(l.id)).length;
   return (
     <section class="view on" id="v-learn">
-      <Band colour="var(--mint)" title={t('learn.title')} lead={<p>{t('learn.lead')}</p>} />
+      <Band colour="var(--mint)" title={t('learn.title')} scene="fretboard" lead={<p>{t('learn.lead')}</p>} />
       <div class="wrap">
         <div class="learn-help">
           <a class="card learn-chords" id="learnChords" href={href('/chords')}>

@@ -1,5 +1,4 @@
 import { href } from '../../base';
-import { WANTED } from '../../content/songs';
 import { LESSON_COUNT } from '../../content/levels';
 import { allSongs } from '../../data/library';
 import { t, tx } from '../../i18n';
@@ -16,14 +15,12 @@ import {
   xp,
 } from '../../state/progress';
 import { today } from '../../state/dates';
-import { learnLevel, openAdd } from '../../state/ui';
+import { learnLevel } from '../../state/ui';
 import { confetti, toast } from '../../ui/feedback';
 import { Ring } from '../../ui/Ring';
 import { Mascot, Sym } from '../../ui/Sym';
-import { Wave } from '../../ui/Wave';
 import { SongCard } from '../songs/SongCard';
-import { Hero3D } from './Hero3D';
-import { Stage } from './Stage';
+import { Scene3D } from '../../ui/Scene3D';
 
 const PLAN_MINUTES: Record<number, number[]> = { 10: [2, 3, 2, 3], 20: [3, 5, 5, 7], 30: [5, 7, 8, 10] };
 
@@ -171,6 +168,9 @@ function StartHere() {
   );
 }
 
+/** Progress cards only mean something once a visitor has started, or already plays. */
+const started = () => xp.value > 0 || done.value.size > 0 || (profile.value?.lvl ?? 0) > 0;
+
 export function Home() {
   return (
     <section class="view on" id="v-home">
@@ -192,20 +192,6 @@ export function Home() {
                 {t('home.ctaSongs')}
               </a>
             </div>
-            <div class="facts">
-              <div>
-                <b>6</b>
-                {t('home.factLevels')}
-              </div>
-              <div>
-                <b>30</b>
-                {t('home.factLessons')}
-              </div>
-              <div>
-                <b>10</b>
-                {t('home.factTools')}
-              </div>
-            </div>
           </div>
           <div class="scene" aria-hidden="true">
             <Sym id="sun" viewBox="0 0 120 120" class="sunx" />
@@ -216,7 +202,7 @@ export function Home() {
             <Sym id="note" viewBox="0 0 44 64" class="n n2" />
             <Sym id="note" viewBox="0 0 44 64" class="n n3" />
             <Mascot class="m bob" />
-            <Hero3D />
+            <Scene3D kind="hero" />
           </div>
         </div>
         <svg class="sea" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
@@ -239,69 +225,20 @@ export function Home() {
       </div>
 
       <div class="wrap">
-        <div class="dash">
-          <ContinueCard />
-          <PlanCard />
-        </div>
+        {started() && (
+          <div class="dash">
+            <ContinueCard />
+            <PlanCard />
+          </div>
+        )}
         <div class="rowh">
           <h2>{t('home.popular')}</h2>
           <a href={href('/songs')}>{t('home.allSongs')}</a>
         </div>
         <PopularRail />
-        <div class="rowh" id="stageHead">
-          <h2>{t('home.stageTitle')}</h2>
-        </div>
-        <p class="mu" style="margin-top:-8px">
-          {t('home.stageLead')}
-        </p>
-        <Stage />
       </div>
-
-      <div class="band yband" style="--c:var(--lemon);padding-top:40px">
-        <div class="wrap" style="display:block">
-          <h2>{t('home.whyTitle')}</h2>
-          <div class="why">
-            {[0, 1, 2, 3].map((i) => (
-              <div key={i} class="card rv">
-                <b>{tx(`home.why.${i}.big`)}</b>
-                {tx(`home.why.${i}.text`)}
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-      <Wave colour="var(--lemon)" />
 
       <div class="wrap">
-        <div class="rowh">
-          <h2>{t('home.wantedTitle')}</h2>
-          <a href={href('/community')}>{t('home.communityLink')}</a>
-        </div>
-        <p class="mu" style="margin-top:-8px">
-          {t('home.wantedLead')}
-        </p>
-        <div class="rail" id="homeWanted">
-          {WANTED.map((w) => (
-            <div key={w.title} class="wcard">
-              <span class="chip a">{tx(`community.tags.${w.tag}`)}</span>
-              <b style="margin-top:8px" translate={false}>
-                {w.title}
-              </b>
-              <span class="mu sm" translate={false}>
-                {w.artist}
-              </span>
-              <div>
-                <button
-                  class="btn s"
-                  style="margin-top:10px"
-                  onClick={() => openAdd({ title: w.title, artist: w.artist, lang: 'si' })}
-                >
-                  {t('home.addChords')}
-                </button>
-              </div>
-            </div>
-          ))}
-        </div>
         <div style="height:30px" />
       </div>
     </section>

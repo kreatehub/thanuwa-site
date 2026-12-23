@@ -178,7 +178,7 @@ test('beginner path: start-here steps, short menu, word list and more tools', as
   await expect(page.locator('#tEar')).toBeVisible();
 });
 
-test('the home hero shows the 3D characters where WebGL is available', async ({ page }) => {
+test('the home hero shows the realistic 3D guitar where WebGL is available', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   await page.goto('/');
@@ -189,5 +189,22 @@ test('the home hero shows the 3D characters where WebGL is available', async ({ 
   } else {
     await expect(page.locator('.scene > svg.m')).toBeVisible();
   }
+  expect(errors).toEqual([]);
+});
+
+test('every page header shows its realistic 3D scene where WebGL is available', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await setup(page);
+  const scenes = { learn: 'fretboard', songs: 'strum', practice: 'metronome', tuning: 'headstock', about: 'guitar' };
+  for (const [path, kind] of Object.entries(scenes)) {
+    await page.goto(`/${path}`);
+    const host = page.locator(`.band3d .scene3d-host[data-scene="${kind}"]`);
+    await expect(host).toBeAttached();
+    const webgl = await page.evaluate(() => !!document.createElement('canvas').getContext('webgl2'));
+    if (webgl) await expect(host.locator('canvas')).toBeVisible({ timeout: 15_000 });
+  }
+  // Leaving a page frees its 3D scene: only one canvas is ever alive in a header.
+  expect(await page.locator('.band3d canvas').count()).toBeLessThanOrEqual(1);
   expect(errors).toEqual([]);
 });

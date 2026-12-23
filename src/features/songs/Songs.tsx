@@ -71,13 +71,7 @@ export function Songs({ slug }: { slug?: string }) {
             {libraryStatus()}
           </p>
         }
-        art={
-          <svg class="art" viewBox="0 0 100 100" style="color:#ffc93c" aria-hidden="true">
-            <g class="spin">
-              <use href="#vinyl" />
-            </g>
-          </svg>
-        }
+        scene="strum"
       />
       <div class="wrap">
         <div class="sbar">

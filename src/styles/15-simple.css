@@ -175,3 +175,29 @@
     opacity: 0;
   }
 }
+
+/* Realistic 3D scene in each page header. */
+.band3d {
+  position: relative;
+  flex: none;
+  width: 280px;
+  height: 190px;
+  margin: -24px 0 -14px;
+}
+.band3d .scene3d-host {
+  inset: 0;
+}
+@media (max-width: 600px) {
+  .band3d {
+    width: 128px;
+    height: 128px;
+    margin: -18px -8px -10px 0;
+  }
+}
+/* Close-ups fade softly into the header colour instead of ending at a hard edge. */
+.band3d .scene3d-host[data-scene='strum'],
+.band3d .scene3d-host[data-scene='fretboard'],
+.band3d .scene3d-host[data-scene='headstock'] {
+  -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 62%, transparent 100%);
+}

@@ -37,7 +37,12 @@ export async function open(page: Page, info: TestInfo, name: PageName) {
       // Beginner simplifications: a shorter menu, the start-here box, the word list, tool leads, the
       // advanced tools moved under "More tools", and the chord box moved lower on Home.
       '#nav a[href$="chords"],#nav a[href$="community"],#tabbar a[href$="chords"],#tabbar a[href$="community"],' +
-      '#startHere,.learn-help,#moreTools,#tMetro>p,#tStrum>p,#tEar,#tFret,#tCapo,#stage,#stageHead,#stageHead+p,.why,.scene3d-host{display:none!important}.scene.is3d>svg{visibility:visible!important}',
+      '#startHere,.learn-help,#moreTools,#tMetro>p,#tStrum>p,#tEar,#tFret,#tCapo,#stage,#stageHead,#stageHead+p,.why,.scene3d-host{display:none!important}.scene.is3d>svg{visibility:visible!important}' +
+      // A simpler home page (no number facts, progress cards only once started, no chord box, no
+      // "why" band, no requests rail), realistic 3D in every page header, and the chord namer
+      // folded under "More tools" on Chords.
+      '.hero .facts,.hero .lead,#v-home .dash,#v-home .yband,#v-home .yband+.wv,.rowh:has(+p+#homeWanted),.rowh:has(+p+#homeWanted)+p,#homeWanted,' +
+      '.band .art,.band3d,#namerCard,#moreChordTools{display:none!important}',
   });
   await page.waitForTimeout(300);
 }

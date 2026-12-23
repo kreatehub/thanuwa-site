@@ -141,7 +141,7 @@
     "titleA": "Learn guitar the fun way, ",
     "titleHl": "from zero",
     "titleB": " to hero.",
-    "lead": "Bite-size lessons, the Sinhala and English songs you love, and games that make practice feel like play. Twenty minutes a day. Totally free.",
+    "lead": "Free guitar lessons for complete beginners. We show you every step, in Sinhala, Tamil or English.",
     "ctaStart": "Start learning ▶",
     "ctaSongs": "Explore songs",
     "factLevels": "levels",
@@ -209,21 +209,21 @@
     "wantedLead": "Know how to play one of these? Add the chords and help thousands of learners.",
     "addChords": "+ Add chords",
     "startTitle": "New to guitar? Start here",
-    "startLead": "Never played before? That’s fine. Do these three steps in order. Each one takes about ten minutes.",
+    "startLead": "Never played before? Just do these three steps, in order.",
     "steps": {
       "0": {
         "title": "Tune your guitar",
-        "text": "Watch a short video, then use the free tuner. A guitar that is in tune sounds right from day one.",
+        "text": "Watch a short video, then tune with our free tuner.",
         "cta": "Watch and tune"
       },
       "1": {
         "title": "Learn your first chords",
-        "text": "Level 0 shows you how to hold the guitar, then your first easy chords, one small goal at a time.",
+        "text": "Learn to hold the guitar and play your first easy chords.",
         "cta": "Start lesson 1"
       },
       "2": {
         "title": "Play your first song",
-        "text": "Put your new chords together in a simple song. The site plays along to keep you in time.",
+        "text": "Play a simple song with your new chords.",
         "cta": "Play the song"
       }
     },
@@ -377,7 +377,8 @@
       "colour": "7th & colour",
       "barre": "Barre",
       "sinhala-keys": "Sinhala song keys"
-    }
+    },
+    "moreLead": "The chord namer, for when you know the basics."
   },
   "practice": {
     "title": "Practice studio",

@@ -5,6 +5,7 @@ import { EASY_SHAPES, isEasy, shapeFor } from '../../theory/shapes';
 import { ChordDiagram } from '../../ui/ChordDiagram';
 import { Playable } from '../../ui/Playable';
 import { Band } from '../shell/Band';
+import { Stage } from '../home/Stage';
 import { Namer } from './Namer';
 
 const tab = signal('beginner');
@@ -23,9 +24,9 @@ export function Chords() {
     : (CHORD_COLLECTIONS.find((c) => c.id === tab.value)?.chords ?? []);
   return (
     <section class="view on" id="v-chords">
-      <Band colour="var(--lemon)" title={t('chords.title')} lead={<p>{t('chords.lead')}</p>} />
+      <Band colour="var(--lemon)" title={t('chords.title')} scene="fretboard" lead={<p>{t('chords.lead')}</p>} />
       <div class="wrap">
-        <Namer />
+        <Stage />
         <div class="sbar">
           <input
             id="cSearch"
@@ -59,6 +60,13 @@ export function Chords() {
             </Playable>
           ))}
         </div>
+        <details class="more-tools" id="moreChordTools">
+          <summary>
+            <b>{t('practice.moreTools')}</b>
+            <span class="mu sm">{t('chords.moreLead')}</span>
+          </summary>
+          <Namer />
+        </details>
         <div style="height:34px" />
       </div>
     </section>

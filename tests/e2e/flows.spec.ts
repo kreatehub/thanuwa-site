@@ -14,6 +14,8 @@ test.describe('learning path and progress', () => {
 
   test('today’s plan completes and logs practice', async ({ page }) => {
     await setup(page);
+    // The progress cards appear on Home once someone has started learning.
+    await page.addInitScript(() => localStorage.setItem('tz-xp', '5'));
     await page.goto('/');
     for (const i of [0, 1, 2, 3]) await page.locator(`#planCard input[data-p="${i}"]`).check();
     await expect(page.locator('#planCard .chip')).toHaveText('4/4');
@@ -99,10 +101,10 @@ test.describe('songs', () => {
     await expect(page.locator('#xpN')).toHaveText('30');
   });
 
-  test('“Add chords” on Home opens the add form pre-filled', async ({ page }) => {
+  test('“Add chords” on Community opens the add form pre-filled', async ({ page }) => {
     await setup(page);
-    await page.goto('/');
-    await page.locator('#homeWanted').getByRole('button', { name: '+ Add chords' }).first().click();
+    await page.goto('/community');
+    await page.locator('#wantList').getByRole('button').first().click();
     await expect(page.locator('#addPanel .sheetw')).toBeVisible();
     await expect(page.locator('#fTitle')).toHaveValue('Adare Wediwela');
     await expect(page.locator('#fArtist')).toHaveValue('Piyath Rajapakse');
@@ -113,6 +115,8 @@ test.describe('chords and practice', () => {
   test('chord search and the namer', async ({ page }) => {
     await setup(page);
     await page.goto('/chords');
+    await expect(page.locator('#stage')).toBeVisible();
+    await page.locator('#moreChordTools summary').click();
     await expect(page.locator('#nmName')).toHaveText('C');
     await page.locator('#cSearch').fill('Ebm C#7');
     await expect(page.locator('#cGrid .cbox')).toHaveCount(2);

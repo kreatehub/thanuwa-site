@@ -19,7 +19,6 @@ import { BADGES, badgeList, bestChanges, currentLevel, done, practiceLog, streak
 import { flush } from '../../state/sync';
 import { navigate, openAdd, openSignIn, openSong } from '../../state/ui';
 import { toast } from '../../ui/feedback';
-import { Mascot } from '../../ui/Sym';
 import { Band } from '../shell/Band';
 import { SongCard } from '../songs/SongCard';
 
@@ -272,9 +271,7 @@ export function Profile() {
         art={
           pic ? (
             <img class="art avatar" src={pic} alt="" width={120} height={120} referrerpolicy="no-referrer" />
-          ) : (
-            <Mascot class="art bob" aria-hidden="true" />
-          )
+          ) : undefined
         }
       />
       <div class="wrap">

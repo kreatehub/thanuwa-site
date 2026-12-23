@@ -12,7 +12,7 @@ import { Tuner } from './Tuner';
 export function Practice() {
   return (
     <section class="view on" id="v-practice">
-      <Band colour="var(--sky)" title={t('practice.title')} lead={<p>{t('practice.lead')}</p>} />
+      <Band colour="var(--sky)" title={t('practice.title')} scene="metronome" lead={<p>{t('practice.lead')}</p>} />
       <div class="wrap">
         <div class="tgrid">
           <Tuner />
