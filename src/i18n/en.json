@@ -995,8 +995,8 @@
     },
     "chords": {
       "0": {
-        "title": "Chord namer",
-        "text": "Not sure what you’re playing? Tap the frets and we’ll name it."
+        "title": "Hear any chord",
+        "text": "Tap a chord name to see exactly where your fingers go, and hear how it should sound."
       },
       "1": {
         "title": "Any chord",

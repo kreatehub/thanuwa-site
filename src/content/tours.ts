@@ -5,7 +5,7 @@ export const TOURS: Record<string, string[]> = {
   songs: ['.sbar', '#sChips', '#sGrid .scard', '#openAdd'],
   player: ['#pKey', '#pPlay', '#pStrip', '#pDl'],
   add: ['#fTitle', '#fConv', '#fBody', '#fSave'],
-  chords: ['#namerCard', '#cSearch', '#cTabs'],
+  chords: ['#stage', '#cSearch', '#cTabs'],
   practice: ['#tTuner', '#tMetro', '#tStrum', '#tChanges', '#moreTools', '#tLog'],
   community: ['#classCard', '#reqCard'],
 };

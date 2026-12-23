@@ -214,7 +214,7 @@ test.describe('onboarding, settings, tours, URLs', () => {
     await setup(page, { 'tz-tours': true });
     await page.goto('/chords');
     await expect(page.locator('#tCard')).toBeVisible();
-    await expect(page.locator('#tTitle')).toHaveText('Chord namer');
+    await expect(page.locator('#tTitle')).toHaveText('Hear any chord');
     await page.keyboard.press('ArrowRight');
     await expect(page.locator('#tTitle')).toHaveText('Any chord');
     await page.keyboard.press('Escape');
